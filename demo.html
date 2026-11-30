@@ -1689,16 +1689,24 @@ button.kpi:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--gla
 select option, select optgroup { background-color: var(--opt-bg); color: var(--opt-ink); }
 select optgroup { font-weight: 700; }
 
-/* Hover (30/11/2026, Xavier): with a mouse, buttons, chips, section tabs and the tiles you click grow a touch, and press in on a click.
-   Any device with a mouse or a touchpad (a touch-screen laptop too); nothing on a phone. The transition wins over the base rule that
-   stops all transitions when Windows has its animations turned off (often a company setting): Xavier asked for it. */
+/* Hover (30/11/2026, Xavier: « comme une bulle », fluide et instantané): with a mouse, what you click swells like a bubble, a touch past
+   its size and back (a spring curve, cubic-bezier(.34, 1.56, .64, 1)), presses in on a click and springs back when let go. Only
+   transform moves (drawn by the graphics card, no layout, no repaint). Any device with a mouse or a touchpad (a touch-screen laptop
+   too); nothing on a phone. The transition wins over the base rule that stops all transitions when Windows has its animations turned
+   off (often a company setting): Xavier asked for it. */
 @media (any-hover: hover) {
-  .btn, .chip, .tabs button, .subtabs button, .todo-tile, button.kpi, a.kpi, .mod-card {
-    transition: transform .14s cubic-bezier(.2, .8, .2, 1), background-color .12s ease, border-color .12s ease, color .12s ease !important;
+  .btn, .chip, .ref-chip, .tabs button, .subtabs button, .seg button, .seg-theme button, .pager .pg-b, .hero-chips > *,
+  .todo-tile, button.kpi, a.kpi, .mod-card, .hm-stat, .wk-item, .hero-row, .q-mini {
+    transition: transform .34s cubic-bezier(.34, 1.56, .64, 1), background-color .12s ease, border-color .12s ease, color .12s ease !important;
   }
-  .btn:hover:not([disabled]), .chip:hover, .tabs button:hover, .subtabs button:hover { transform: scale(1.05); }
-  .todo-tile:hover, button.kpi:hover, a.kpi:hover, .mod-card:hover { transform: translateY(-3px) scale(1.03); }
-  .btn:active:not([disabled]), .chip:active, .tabs button:active, .subtabs button:active, .todo-tile:active, button.kpi:active, a.kpi:active { transform: scale(.97); transition-duration: .08s; }
+  .btn:hover:not([disabled]), .chip:hover, .ref-chip:hover, .tabs button:hover, .subtabs button:hover, .seg button:hover,
+  .seg-theme button:hover, .pager .pg-b:hover:not([disabled]), .hero-chips > *:hover { transform: scale(1.07); }
+  .todo-tile:hover, button.kpi:hover, a.kpi:hover, .mod-card:hover, .hm-stat:hover, .wk-item:hover, .hero-row:hover, .q-mini:hover { transform: translateY(-3px) scale(1.035); }
+  .btn:active:not([disabled]), .chip:active, .ref-chip:active, .tabs button:active, .subtabs button:active, .seg button:active,
+  .seg-theme button:active, .pager .pg-b:active, .hero-chips > *:active, .todo-tile:active, button.kpi:active, a.kpi:active,
+  .mod-card:active, .hm-stat:active, .wk-item:active, .hero-row:active, .q-mini:active { transform: scale(.95); transition: transform .09s ease-out !important; }
+  /* Room for the swell in the rows of chips that slide sideways (they cut what passes their edge). */
+  .chips { padding: 5px 6px 7px; margin: -5px -6px -5px; }
 }
 /* The soft lights behind the glass are drawn once and only moved while the page scrolls. */
 body::before { will-change: transform; transform: translateZ(0); }
