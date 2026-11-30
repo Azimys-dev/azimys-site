@@ -1367,7 +1367,7 @@ details.panel.cv-raw { padding: .8rem 1rem; }
 /* Étiquettes (fiches, scanned QR codes, À traiter on the home page): a band that goes from the deep shade to the vivid one,
    over a frosted body, a fine coloured edge and a soft glow of the same colour. */
 .label, .todo-tile { border: 1px solid color-mix(in srgb, var(--tone-v, var(--tone)) 42%, transparent); border-radius: 18px; overflow: hidden;
-  background: var(--glass-bg); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+  background: var(--glass-bg);
   box-shadow: var(--glass-hi), 0 18px 36px -20px color-mix(in srgb, var(--tone-v, var(--tone)) 55%, transparent), 0 2px 6px -2px rgba(16, 40, 50, .12); }
 /* Red starts from a deep red (--bad-b), not from its light text shade, so it stays an intense red and never turns pink (Xavier). */
 .label-band, .todo-tile .tt-band { background: linear-gradient(120deg, var(--tone-b, var(--tone)) 0%, var(--tone-v, var(--tone)) 100%); color: var(--band-ink); }
@@ -1382,10 +1382,10 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
     radial-gradient(38vmax 38vmax at 34% 104%, var(--blob-3), transparent 68%), radial-gradient(30vmax 30vmax at 70% 88%, var(--blob-4), transparent 70%),
     radial-gradient(34vmax 34vmax at 48% 40%, var(--blob-5), transparent 70%); }
 
-/* Glass surfaces. */
-.top-inner, .panel, .kpi, .todo-tile, .notice, .alert, .week, .mod-card, .pk-sec, .chosen, .offers {
-  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
-}
+/* Glass surfaces. Only what floats over the page (header, bars, windows) blurs what passes behind it: the cards in the page sit on
+   the soft lights, which blurring hardly changes, and blurring them again at every step of a scroll made it jerky (30/11/2026,
+   Xavier: one frame in two was late on a company PC; none since). */
+.top-inner { -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); }
 .panel, .kpi, .week { background: var(--glass-bg); border: 1px solid var(--glass-line); box-shadow: var(--glass-hi), var(--glass-shadow), 0 0 0 1px var(--glass-edge); }
 .panel { border-radius: 22px; padding: 1.15rem 1.2rem; }
 .panel-head h2 { font-size: 1.35rem; }
@@ -1694,7 +1694,7 @@ select optgroup { font-weight: 700; }
    stops all transitions when Windows has its animations turned off (often a company setting): Xavier asked for it. */
 @media (any-hover: hover) {
   .btn, .chip, .tabs button, .subtabs button, .todo-tile, button.kpi, a.kpi, .mod-card {
-    transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s ease, background-color .15s ease, border-color .15s ease, color .15s ease, filter .15s ease !important;
+    transition: transform .14s cubic-bezier(.2, .8, .2, 1), background-color .12s ease, border-color .12s ease, color .12s ease !important;
   }
   .btn:hover:not([disabled]), .chip:hover, .tabs button:hover, .subtabs button:hover { transform: scale(1.05); }
   .todo-tile:hover, button.kpi:hover, a.kpi:hover, .mod-card:hover { transform: translateY(-3px) scale(1.03); }
