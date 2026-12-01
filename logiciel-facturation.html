@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Factures numérotées depuis les livraisons, avoirs, TVA par client, paiements et retards, journal des ventes : le module Facturation d'Azimys.">
+<meta name="description" content="Factures et avoirs prêts pour la facture électronique de 2027, TVA par client, paiements et retards : la Facturation d'Azimys, seule, dès 9 € TTC par mois.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect x='1' y='1' width='32' height='32' rx='7' fill='%23145a6e'/%3E%3Ccircle cx='17' cy='17' r='10' fill='none' stroke='%23fff' stroke-width='1.6' opacity='.45'/%3E%3Cg transform='rotate(35 17 17)'%3E%3Cpath d='M17 6l4 11h-8z' fill='%23fff'/%3E%3Cpath d='M17 28l-4-11h8z' fill='%23f3f5f4' opacity='.8'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="canonical" href="https://azimys.com/logiciel-facturation.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Azimys">
-<meta property="og:title" content="Facturation : de la livraison à l'encaissement">
-<meta property="og:description" content="Factures numérotées depuis les livraisons, avoirs, TVA par client, paiements et retards, journal des ventes : le module Facturation d'Azimys.">
+<meta property="og:title" content="Facturation et facture électronique, dès 9 € TTC par mois">
+<meta property="og:description" content="Factures et avoirs prêts pour la facture électronique de 2027, TVA par client, paiements et retards : la Facturation d'Azimys, seule, dès 9 € TTC par mois.">
 <meta property="og:url" content="https://azimys.com/logiciel-facturation.html">
 <meta property="og:image" content="https://azimys.com/assets/og/logiciel-facturation.jpg">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Azimys", "item": "https://azimys.com/"}, {"@type": "ListItem", "position": 2, "name": "Facturation", "item": "https://azimys.com/logiciel-facturation.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Peut-on corriger une facture émise ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, comme la règle le demande : une facture émise est définitive. Une erreur se corrige par un avoir, puis une nouvelle facture si besoin."}}, {"@type": "Question", "name": "Et pour une micro-entreprise ?", "acceptedAnswer": {"@type": "Answer", "text": "Cochez la franchise en base de TVA dans les réglages : les devis, commandes et factures portent alors la mention « TVA non applicable, article 293 B du CGI »."}}, {"@type": "Question", "name": "Azimys est-il prêt pour la facture électronique ?", "acceptedAnswer": {"@type": "Answer", "text": "La réception des factures électroniques est obligatoire pour toutes les entreprises depuis le 1er septembre 2026, et leur émission le sera pour les PME et les micro-entreprises au 1er septembre 2027, par une plateforme agréée. Le raccordement d'Azimys à une plateforme agréée est prévu avant cette date."}}, {"@type": "Question", "name": "Notre comptable peut-il récupérer les ventes ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui : le journal des ventes s'exporte en Excel, avec les factures, les avoirs et les paiements."}}]}</script>
 <style>body{margin:0}[hidden]{display:none!important}</style>
-<title>Logiciel de facturation pour PME : factures, avoirs, relances · Azimys</title>
+<title>Logiciel de facturation et facture électronique · Azimys</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
   /* Layout: single-column sales page on a cool workshop paper. One bold element: the fanned status labels in the hero.
@@ -441,6 +441,13 @@
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
+  /* Entry offer under the hero (01/12/2026): the billing alone, ready for the e-invoicing of 2027. */
+  .hero .ein { display: inline-flex; align-items: center; gap: .4rem .65rem; flex-wrap: nowrap; margin: 0 0 1.1rem; padding: .4rem .9rem .4rem .45rem; white-space: nowrap; border-radius: 999px;
+    background: rgba(255, 255, 255, .72); border: 1px solid rgba(20, 90, 110, .18); box-shadow: 0 8px 22px -14px rgba(16, 40, 50, .45); color: inherit; text-decoration: none; font-size: .95rem; }
+  .hero .ein b { background: linear-gradient(100deg, #145a6e, #1f86b2); color: #fff; padding: .25rem .7rem; border-radius: 999px; font-size: .82rem; letter-spacing: .02em; }
+  .hero .ein i { font-style: normal; color: #145a6e; font-weight: 700; }
+  .hero .ein:hover { border-color: rgba(20, 90, 110, .4); }
+  @media (max-width: 560px) { .hero .ein { flex-wrap: wrap; white-space: normal; border-radius: 18px; padding: .5rem .8rem .55rem .5rem; } }
 </style>
 <style>
   .crumbs { font-size: .92rem; color: var(--muted); margin: 0 0 1.1rem; }
@@ -786,12 +793,12 @@
         <p class="crumbs"><a href="./">Azimys</a> › <a href="./#modules">Modules</a> › Facturation</p>
         <h1 id="h1">Des factures justes, payées à temps.</h1>
         <p class="kicker">Factures, avoirs, paiements, retards.</p>
-        <p class="lead">La facture se fait depuis la livraison, avec la bonne TVA pour chaque client et les mentions légales. Une fois émise, elle est numérotée et ne se modifie plus : une erreur se corrige par un avoir. Les paiements s'enregistrent, et les factures en retard s'affichent dès l'accueil.</p>
+        <p class="lead">Saisissez une facture en une minute, ou faites-la depuis une livraison : la bonne TVA pour chaque client et les mentions légales sont mises pour vous. Une fois émise, elle est numérotée et ne se modifie plus : une erreur se corrige par un avoir. Les paiements s'enregistrent, et les factures en retard s'affichent dès l'accueil.</p>
         <div class="cta">
           <a class="btn btn-main" href="demo.html#activite:menuiserie/facturation">Essayer la démo</a>
           <a class="btn" href="#fonctions">Voir les fonctions</a>
         </div>
-        <p class="proof">Avec le module Commandes, dont il facture les livraisons.</p>
+        <p class="proof">Seul, sans aucun autre module, dès 9 € TTC par mois. Prêt pour la facture électronique de 2027.</p>
       </div>
       <div class="ui" aria-hidden="true">
         <div class="ui-row"><span><span class="r">FA-26-0112</span>Épicerie Martin</span><span class="pill p-bad">En retard</span><span class="sub">Échue depuis 12 jours : 1 240,00 € TTC</span></div>
@@ -805,14 +812,14 @@
     <div class="wrap">
       <div class="head">
         <p class="eyebrow"><svg aria-hidden="true"><use href="#mark"/></svg>Module <span>Facturation</span></p>
-        <h2 id="fn">De la livraison à l'encaissement.</h2>
-        <p>Le module Facturation reprend ce qui a été livré, calcule la TVA de chaque client et suit chaque facture jusqu'à son paiement.</p>
+        <h2 id="fn">De la facture à l'encaissement.</h2>
+        <p>Le module Facturation fait vos factures, seul ou à partir de ce qui a été livré, calcule la TVA de chaque client et suit chaque facture jusqu'à son paiement.</p>
       </div>
 
       <article class="feature">
         <div class="f-text">
           <h3>Une facture conforme, en un clic.</h3>
-          <p>Les lignes viennent de la livraison. Azimys applique le régime de TVA du client, France, Union européenne ou export, ou la mention « TVA non applicable, article 293 B du CGI » pour une micro-entreprise, et ajoute l'échéance, les pénalités de retard et l'indemnité forfaitaire de 40 € pour frais de recouvrement.</p>
+          <p>Les lignes se saisissent, se prennent dans vos articles ou viennent de la livraison. Azimys applique le régime de TVA du client, France, Union européenne ou export, ou la mention « TVA non applicable, article 293 B du CGI » pour une micro-entreprise, et ajoute l'échéance, les pénalités de retard et l'indemnité forfaitaire de 40 € pour frais de recouvrement.</p>
           <ul><li>Numérotation continue</li><li>Mentions légales et conditions de paiement</li><li>Votre logo et vos coordonnées bancaires</li></ul>
         </div>
         <div class="ui" aria-hidden="true">
@@ -845,7 +852,7 @@
         </div>
       </article>
 
-      <div class="more"><div><h3>Montants protégés</h3><p>Les totaux et le chiffre d'affaires ne s'affichent qu'à l'administrateur et aux personnes qui facturent.</p></div><div><h3>Coordonnées bancaires</h3><p>Votre IBAN sur chaque facture, réservé à ceux qui facturent.</p></div><div><h3>Facture électronique</h3><p>Réception obligatoire depuis le 1er septembre 2026. L'émission par plateforme agréée, obligatoire pour les PME au 1er septembre 2027, est prévue.</p></div><div><h3>Exports</h3><p>Factures, avoirs et paiements en Excel.</p></div></div>
+      <div class="more"><div><h3>Montants protégés</h3><p>Les totaux et le chiffre d'affaires ne s'affichent qu'à l'administrateur et aux personnes qui facturent.</p></div><div><h3>Coordonnées bancaires</h3><p>Votre IBAN sur chaque facture, réservé à ceux qui facturent.</p></div><div><h3>Facture électronique</h3><p>Réception obligatoire depuis le 1er septembre 2026, émission au plus tard le 1er septembre 2027 pour les PME, TPE et micro-entreprises. Azimys fait déjà vos factures au format européen exigé (EN 16931), prêtes pour la plateforme agréée.</p></div><div><h3>Exports</h3><p>Factures, avoirs et paiements en Excel.</p></div></div>
     </div>
   </section>
 
@@ -854,7 +861,7 @@
       <div>
         <div class="head" style="margin-bottom:1.5rem">
           <h2 id="cf">Son prix, selon votre équipe.</h2>
-          <p>Le module Facturation demande le module Commandes. Sans engagement : vous l'activez ou le coupez d'un mois sur l'autre. <a href="tarifs.html" style="color:#fff">Tous les tarifs</a>.</p>
+          <p>Le module Facturation s'utilise seul, ou avec les Commandes pour facturer leurs livraisons. Sans engagement : vous l'activez ou le coupez d'un mois sur l'autre. <a href="tarifs.html" style="color:#fff">Tous les tarifs</a>.</p>
         </div>
         <table class="rules">
           <thead><tr><th scope="col">Votre équipe</th><th scope="col">Facturation, TTC par mois</th></tr></thead>
@@ -866,7 +873,7 @@
         </table>
       </div>
       <ul class="checks">
-        <li>Factures numérotées depuis les livraisons</li>
+        <li>Factures saisies ou faites depuis les livraisons</li>
         <li>TVA par client : France, UE, export</li>
         <li>Franchise en base pour les micro-entreprises</li>
         <li>Avoirs partiels ou totaux</li>

@@ -441,6 +441,13 @@
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
+  /* Entry offer under the hero (01/12/2026): the billing alone, ready for the e-invoicing of 2027. */
+  .hero .ein { display: inline-flex; align-items: center; gap: .4rem .65rem; flex-wrap: nowrap; margin: 0 0 1.1rem; padding: .4rem .9rem .4rem .45rem; white-space: nowrap; border-radius: 999px;
+    background: rgba(255, 255, 255, .72); border: 1px solid rgba(20, 90, 110, .18); box-shadow: 0 8px 22px -14px rgba(16, 40, 50, .45); color: inherit; text-decoration: none; font-size: .95rem; }
+  .hero .ein b { background: linear-gradient(100deg, #145a6e, #1f86b2); color: #fff; padding: .25rem .7rem; border-radius: 999px; font-size: .82rem; letter-spacing: .02em; }
+  .hero .ein i { font-style: normal; color: #145a6e; font-weight: 700; }
+  .hero .ein:hover { border-color: rgba(20, 90, 110, .4); }
+  @media (max-width: 560px) { .hero .ein { flex-wrap: wrap; white-space: normal; border-radius: 18px; padding: .5rem .8rem .55rem .5rem; } }
 </style>
 <style>
   .crumbs { font-size: .92rem; color: var(--muted); margin: 0 0 1.1rem; }
@@ -818,7 +825,7 @@
           <ul>
             <li data-m="commandes"><label><input type="checkbox" value="commandes"><b>Devis et commandes<em data-pr="commandes">15 €</em></b><span>Devis, ventes, réparations et maintenances : le stock est réservé, chaque commande suivie jusqu'à la livraison.</span></label></li>
             <li data-m="bl"><label><input type="checkbox" value="bl"><b>Bons de livraison<em data-pr="bl">5 €</em></b><span>Imprimés avec les lots et les n° de série livrés.</span></label></li>
-            <li data-m="facturation"><label><input type="checkbox" value="facturation"><b>Facturation<em data-pr="facturation">9 €</em></b><span>Factures, avoirs, échéances, relances et journal des ventes pour le comptable.</span></label></li>
+            <li data-m="facturation"><label><input type="checkbox" value="facturation"><b>Facturation<em data-pr="facturation">9 €</em></b><span>Factures, avoirs, échéances, relances et journal des ventes, prêts pour la facture électronique de 2027. Peut se prendre seul.</span></label></li>
           </ul>
         </div>
         <div class="dom">
@@ -868,7 +875,7 @@
       <div class="size" role="radiogroup" aria-label="Taille de votre équipe"><span>Votre équipe :</span><button type="button" role="radio" data-t="tpe" aria-checked="true">1 à 3 utilisateurs</button><button type="button" role="radio" data-t="pme" aria-checked="false">4 à 15 utilisateurs</button><button type="button" role="radio" data-t="ent" aria-checked="false">16 et plus</button></div>
       <div class="carte">
         <div class="carte-head"><h3>À la carte : un seul module suffit</h3><p>Vous ne payez que les modules que vous activez. Prix TTC par mois.</p></div>
-        <ul class="carte-list"><li><span><b>Magasin</b><small>Stock par lot et n° de série, péremptions, inventaire ; requis pour les commandes et les achats</small></span><em data-pr="magasin">19 €</em></li><li><span><b>Outillage étalonné</b><small>Échéances, sorties par dossier, planning, analyse d'impact</small></span><em data-pr="outillage">15 €</em></li><li><span><b>Devis et commandes</b><small>Devis, ventes et réparations, réservation du stock</small></span><em data-pr="commandes">15 €</em></li><li><span><b>Bons de livraison</b><small>Avec les lots et les n° de série</small></span><em data-pr="bl">5 €</em></li><li><span><b>Achats</b><small>Manquants, commandes fournisseurs, réception sur certificat</small></span><em data-pr="achats">9 €</em></li><li><span><b>Atelier : OF et OM</b><small>Opérations visées, heures, contrôle final</small></span><em data-pr="atelier">19 €</em></li><li><span><b>Certificats de conformité</b><small>Signés par une personne habilitée</small></span><em data-pr="coc">5 €</em></li><li><span><b>EASA Form 1</b><small>Production et maintenance, bilingue</small></span><em data-pr="f1">9 €</em></li><li><span><b>Facturation</b><small>Factures, avoirs, relances, journal des ventes</small></span><em data-pr="facturation">9 €</em></li><li><span><b>Planning et congés</b><small>Congés, absences, demandes à valider</small></span><em data-pr="planning">9 €</em></li><li><span><b>Matrice de compétences</b><small>Niveaux par personne, compétences fragiles</small></span><em data-pr="competences">5 €</em></li><li><span><b>Formations</b><small>Validités et alertes avant expiration</small></span><em data-pr="formations">9 €</em></li><li><span><b>Suivi d'activité</b><small>Équipements reçus par jour, par semaine et par n° de série</small></span><em data-pr="suivi">5 €</em></li><li><span><b>Parc automobile</b><small>Kilométrage, entretiens, CT et assurances, coûts par véhicule</small></span><em data-pr="vehicules">8 €</em></li><li><span><b>Qualité</b><small>Rapports d'inspection, non-conformités, SQDP, indicateurs</small></span><em data-pr="qualite">15 €</em></li></ul>
+        <ul class="carte-list"><li><span><b>Magasin</b><small>Stock par lot et n° de série, péremptions, inventaire ; requis pour les commandes et les achats</small></span><em data-pr="magasin">19 €</em></li><li><span><b>Outillage étalonné</b><small>Échéances, sorties par dossier, planning, analyse d'impact</small></span><em data-pr="outillage">15 €</em></li><li><span><b>Devis et commandes</b><small>Devis, ventes et réparations, réservation du stock</small></span><em data-pr="commandes">15 €</em></li><li><span><b>Bons de livraison</b><small>Avec les lots et les n° de série</small></span><em data-pr="bl">5 €</em></li><li><span><b>Achats</b><small>Manquants, commandes fournisseurs, réception sur certificat</small></span><em data-pr="achats">9 €</em></li><li><span><b>Atelier : OF et OM</b><small>Opérations visées, heures, contrôle final</small></span><em data-pr="atelier">19 €</em></li><li><span><b>Certificats de conformité</b><small>Signés par une personne habilitée</small></span><em data-pr="coc">5 €</em></li><li><span><b>EASA Form 1</b><small>Production et maintenance, bilingue</small></span><em data-pr="f1">9 €</em></li><li><span><b>Facturation</b><small>Factures et avoirs, facture électronique 2027, relances ; peut se prendre seul</small></span><em data-pr="facturation">9 €</em></li><li><span><b>Planning et congés</b><small>Congés, absences, demandes à valider</small></span><em data-pr="planning">9 €</em></li><li><span><b>Matrice de compétences</b><small>Niveaux par personne, compétences fragiles</small></span><em data-pr="competences">5 €</em></li><li><span><b>Formations</b><small>Validités et alertes avant expiration</small></span><em data-pr="formations">9 €</em></li><li><span><b>Suivi d'activité</b><small>Équipements reçus par jour, par semaine et par n° de série</small></span><em data-pr="suivi">5 €</em></li><li><span><b>Parc automobile</b><small>Kilométrage, entretiens, CT et assurances, coûts par véhicule</small></span><em data-pr="vehicules">8 €</em></li><li><span><b>Qualité</b><small>Rapports d'inspection, non-conformités, SQDP, indicateurs</small></span><em data-pr="qualite">15 €</em></li></ul>
       </div>
       <div class="plans-head"><h3>Ou une formule, pour payer moins</h3><p>Plusieurs modules ensemble, moins chers qu'à la carte. Les prix suivent la taille de votre équipe.</p></div>
       <div class="plans">
@@ -949,7 +956,7 @@
   };
   var TL = { tpe: '1 à 3 utilisateurs', pme: '4 à 15 utilisateurs', ent: '16 utilisateurs et plus' };
   var T = 'tpe', PRICE = PRICES[T];
-  var NEEDS = { commandes: 'magasin', achats: 'magasin', bl: 'commandes', atelier: 'commandes', coc: 'commandes', f1: 'commandes', facturation: 'commandes' };
+  var NEEDS = { commandes: 'magasin', achats: 'magasin', bl: 'commandes', atelier: 'commandes', coc: 'commandes', f1: 'commandes' };
   var ALL = Object.keys(PRICE);
   var PLANS = [{ k: 'commerce', label: 'Gestion commerciale', price: { tpe: 39, pme: 79, ent: 109 }, on: ['magasin', 'commandes', 'bl', 'achats', 'facturation'] },
     { k: 'equipe', label: 'Équipe', price: { tpe: 19, pme: 39, ent: 49 }, on: ['planning', 'competences', 'formations'] },
