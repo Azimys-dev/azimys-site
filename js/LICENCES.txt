@@ -206,3 +206,5 @@ xlsx.full.min.js : SheetJS Community Edition 0.18.5, (c) 2013-present SheetJS LL
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+pdfjs/ : PDF.js 6.2.108, (c) Mozilla Foundation et contributeurs, licence Apache 2.0 (pdfjs/LICENSE).
