@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://azimys.com/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-de-stock.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-de-stock.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-achats-fournisseurs.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-devis-commandes.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-bon-de-livraison.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-facturation.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-ordre-de-fabrication.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-suivi-activite.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-qualite-non-conformites.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/coc-form1-bon-de-livraison.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/planning-conges-competences.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-competences.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-matrice-competences.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-suivi-formations.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-suivi-etalonnage.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
@@ -18,21 +18,66 @@
   <url><loc>https://azimys.com/erp-simple-pme.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-gestion-commerciale.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/logiciel-tracabilite-lots.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-aeronautique-part-145.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-usinage.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-maintenance-industrielle.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-cosmetique-savonnerie.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-menuiserie.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-plomberie-chauffage.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-garage.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-epicerie.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-cave-a-vin.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-boutique-vetements.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-boulangerie.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-restaurant-traiteur.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-brasserie-artisanale.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-ambulance.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://azimys.com/logiciel-gestion-entreprise-nettoyage.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-aeronautique-part-145.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-usinage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-maintenance-industrielle.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-cosmetique-savonnerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-menuiserie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-plomberie-chauffage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-garage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-epicerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-cave-a-vin.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-boutique-vetements.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-boulangerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-restaurant-traiteur.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-brasserie-artisanale.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-ambulance.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-entreprise-nettoyage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-atelier-aeronautique.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-atelier-aeronautique.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-atelier-aeronautique.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-usinage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-usinage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-usinage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-maintenance-industrielle.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-maintenance-industrielle.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-maintenance-industrielle.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-cosmetique-savonnerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-cosmetique-savonnerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-cosmetique-savonnerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-menuiserie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-menuiserie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-menuiserie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-plombier-electricien.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-plombier-electricien.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-plombier-electricien.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-garage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-garage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-garage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-epicerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-epicerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-epicerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-cave-a-vin.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-cave-a-vin.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-cave-a-vin.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-boutique-vetements.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-boutique-vetements.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-boutique-vetements.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-boulangerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-boulangerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-boulangerie.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-restaurant.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-restaurant.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-restaurant.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-brasserie-artisanale.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-brasserie-artisanale.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-brasserie-artisanale.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-ambulance.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-ambulance.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-ambulance.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-facturation-entreprise-nettoyage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/logiciel-gestion-stock-entreprise-nettoyage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
+  <url><loc>https://azimys.com/planning-conges-entreprise-nettoyage.html</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/qu-est-ce-qu-un-erp.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/prix-erp-pme.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://azimys.com/passer-d-excel-a-un-logiciel-de-gestion.html</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
