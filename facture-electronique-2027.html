@@ -772,6 +772,46 @@
   form.lead.sent p { color: var(--on-dark); margin: 0; }
   @media (max-width: 560px) { form.lead .lf2 { grid-template-columns: 1fr; } form.lead .btn { justify-self: stretch; } }
 </style>
+<style>
+  .toc { position: sticky; top: var(--toc-top, 70px); z-index: 15; padding: 6px max(12px, 2vw) 0; pointer-events: none; }
+  .toc .wrap { pointer-events: auto; display: flex; gap: .4rem; align-items: center; overflow-x: auto; scrollbar-width: none; padding: .45rem .6rem; border-radius: 16px;
+    background: rgba(255, 255, 255, .86); border: 1px solid rgba(15, 76, 92, .12); box-shadow: 0 8px 24px -14px rgba(15, 50, 60, .35); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  .toc .wrap::-webkit-scrollbar { display: none; }
+  .toc span { font: 600 .78rem/1 var(--font-ui); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); white-space: nowrap; padding: 0 .4rem 0 .2rem; }
+  .toc a { flex: none; white-space: nowrap; text-decoration: none; font: 600 .92rem/1 var(--font-ui); color: var(--petrol); padding: .55rem .85rem; border-radius: 999px; }
+  .toc a:hover { background: rgba(15, 76, 92, .08); }
+  .toc a.on { background: var(--petrol); color: #fff; }
+  main section h2[id] { scroll-margin-top: calc(var(--toc-top, 70px) + 90px); }
+  .ftabs { display: flex; gap: .45rem; flex-wrap: wrap; margin: 0 0 1.4rem; }
+  .ftabs button { cursor: pointer; border: 1px solid rgba(15, 76, 92, .18); background: rgba(255, 255, 255, .7); color: var(--petrol); font: 600 .95rem/1.2 var(--font-ui); padding: .6rem 1rem; border-radius: 999px; text-align: left; }
+  .ftabs button[aria-selected="true"] { background: var(--petrol); color: #fff; border-color: var(--petrol); }
+  .ft-on article.feature[hidden] { display: none; }
+  .ft-on article.feature { margin-top: 0; padding-top: 0; border-top: 0; }
+  details.lead-d > summary { list-style: none; cursor: pointer; display: inline-flex; margin-top: 1.4rem; }
+  details.lead-d > summary::-webkit-details-marker { display: none; }
+  details.lead-d[open] > summary { display: none; }
+  @media (max-width: 760px) {
+    .toc span { display: none; }
+    .toc a { font-size: .88rem; padding: .5rem .75rem; }
+    .ftabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; }
+    .ftabs::-webkit-scrollbar { display: none; }
+    .ftabs button { flex: none; white-space: nowrap; }
+    .related, .mods, .mm-trades, .gl { display: flex !important; flex-wrap: nowrap !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: .8rem; margin-inline: -1rem; padding: .2rem 1rem 1rem; scrollbar-width: none; }
+    .related::-webkit-scrollbar, .mods::-webkit-scrollbar, .mm-trades::-webkit-scrollbar, .gl::-webkit-scrollbar { display: none; }
+    .related > a, .gl > a { flex: 0 0 78%; scroll-snap-align: start; }
+    .mods > .mg { flex: 0 0 84%; scroll-snap-align: start; }
+    .mm-trades > a { flex: none; scroll-snap-align: start; }
+    .more { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: .8rem; margin-inline: -1rem; padding: .2rem 1rem 1rem; scrollbar-width: none; }
+    .more::-webkit-scrollbar { display: none; }
+    .more > div { flex: 0 0 72%; scroll-snap-align: start; }
+    .mods-c, .plans { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: .8rem; margin-inline: -1rem; padding: .2rem 1rem 1rem; scrollbar-width: none; }
+    .mods-c::-webkit-scrollbar, .plans::-webkit-scrollbar { display: none; }
+    .mods-c > div, .plans > * { flex: 0 0 82%; scroll-snap-align: start; }
+  }
+  details.carte-d > summary { cursor: pointer; list-style: none; display: inline-flex; margin: 0 0 1.2rem; }
+  details.carte-d > summary::-webkit-details-marker { display: none; }
+  details.carte-d[open] > summary { display: none; }
+</style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="mark" viewBox="0 0 34 24">
@@ -797,6 +837,7 @@
       <div class="dl"><a class="btn btn-main" href="#test">Faire le test</a><a class="btn" href="demo.html#activite:menuiserie/facturation">Essayer la facturation dans Azimys</a></div>
     </div>
   </section>
+<nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Voir aussi</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
 
   <section class="band white" aria-label="Facture électronique 2027">
     <div class="wrap">
@@ -899,8 +940,7 @@
   }
   f.addEventListener('change', run); run();
 })();
-</script>
-  <section class="band" aria-labelledby="rel">
+</script>  <section class="band" aria-labelledby="rel">
     <div class="wrap">
       <div class="head"><h2 id="rel">Pour aller plus loin.</h2><p>Le module d'Azimys qui le fait pour vous, sans fichier à tenir. <a href="modeles-excel-gratuits.html">Les modèles Excel gratuits</a> · <a href="guides.html#outils">les outils gratuits</a>.</p></div>
       <div class="related"><a href="logiciel-facturation.html"><h3>Facturation</h3><p>Factures, avoirs, échéances, relances, journal des ventes.</p></a><a href="mentions-obligatoires-facture.html"><h3>Quelles mentions mettre sur une facture ?</h3><p>La liste complète, les nouvelles mentions et la facture électronique.</p></a><a href="calculateur-conges-payes.html"><h3>Calculateur de congés payés</h3><p>Les congés acquis, arrivée en cours d'année et arrêt maladie compris.</p></a><a href="date-recyclage-habilitation.html"><h3>Date de recyclage d'une habilitation</h3><p>Habilitation électrique, SST, CACES, amiante : la date de fin et quand recycler.</p></a></div>
@@ -910,7 +950,7 @@
     <div class="wrap contact">
       <div><h2 id="ct">Essayez Azimys.</h2><p>La démo s'ouvre tout de suite, sans inscription, avec des données d'exemple. Pour une présentation de 15 minutes en visio, ou un essai avec vos propres données, laissez vos coordonnées : nous vous répondons au plus vite.</p>
         <div class="cta"><a class="btn btn-main" href="demo.html">Essayer la démo</a><a class="btn" href="mailto:contact@azimys.com?subject=Azimys">Écrire à contact@azimys.com</a></div></div>
-      <form class="card lead" id="lead" novalidate data-demo="demo.html">
+      <details class="lead-d"><summary class="btn btn-main">Demander une démo en visio</summary><form class="card lead" id="lead" novalidate data-demo="demo.html">
         <h3>Demander une démo</h3>
         <div class="lf2"><label>Nom et prénom<input name="nom" autocomplete="name" maxlength="120" required></label><label>Entreprise<input name="societe" autocomplete="organization" maxlength="160"></label></div>
         <div class="lf2"><label>E-mail<input name="email" type="email" autocomplete="email" maxlength="200" required></label><label><b>Téléphone <i>(facultatif)</i></b><input name="tel" type="tel" autocomplete="tel" maxlength="30"></label></div>
@@ -920,7 +960,7 @@
         <p class="lead-err" role="alert"></p>
         <button class="btn btn-main" type="submit">Envoyer ma demande</button>
         <p class="lead-note">Vos coordonnées servent seulement à vous répondre : ni revendues, ni cédées. <a href="mentions-legales.html#confidentialite">Confidentialité</a></p>
-      </form>
+      </form></details>
     </div>
   </section>
 </main>
@@ -974,6 +1014,42 @@
   var r = '', s = '';
   try { r = document.referrer ? new URL(document.referrer).hostname : ''; s = new URLSearchParams(location.search).get('utm_source') || ''; } catch (e) {}
   try { fetch(API + '/api/site/vue', { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ p: location.pathname + location.hash, r: r, s: s }) }).catch(function () {}); } catch (e) {}
+})();
+</script>
+<script>
+(function () {
+  var top = document.querySelector('header.top'), toc = document.querySelector('.toc');
+  var fit = function () { if (top) document.documentElement.style.setProperty('--toc-top', top.offsetHeight + 'px'); };
+  fit(); addEventListener('resize', fit);
+  /* The functions in tabs: one shown at a time, the others one click away. */
+  [].forEach.call(document.querySelectorAll('#fonctions > .wrap'), function (w) {
+    var arts = [].slice.call(w.querySelectorAll(':scope > article.feature'));
+    if (arts.length < 2) return;
+    var bar = document.createElement('div'); bar.className = 'ftabs'; bar.setAttribute('role', 'tablist');
+    arts.forEach(function (a, i) {
+      var h = a.querySelector('h3'), b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = (h ? h.textContent : 'Fonction ' + (i + 1)).replace(/[.\s]+$/, '');
+      b.setAttribute('aria-selected', i ? 'false' : 'true');
+      b.addEventListener('click', function () {
+        arts.forEach(function (x, j) { x.hidden = j !== i; bar.children[j].setAttribute('aria-selected', j === i ? 'true' : 'false'); });
+        b.scrollIntoView({ block: 'nearest', inline: 'center' });
+      });
+      bar.appendChild(b); a.hidden = i > 0;
+    });
+    arts[0].parentNode.insertBefore(bar, arts[0]); w.classList.add('ft-on');
+  });
+  /* The form: open on a large screen, one button away on a phone. */
+  var d = document.querySelector('details.lead-d');
+  if (d && matchMedia('(min-width: 981px)').matches) d.open = true;
+  if (!toc || !('IntersectionObserver' in window)) return;
+  var links = [].slice.call(toc.querySelectorAll('a')), seen = {};
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { seen[e.target.getAttribute('aria-labelledby')] = e.isIntersecting; });
+    var cur = links.filter(function (a) { return seen[a.getAttribute('data-toc')]; })[0];
+    links.forEach(function (a) { a.classList.toggle('on', a === cur); });
+    if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  links.forEach(function (a) { var h = document.getElementById(a.getAttribute('data-toc')), s = h && h.closest('section'); if (s) io.observe(s); });
 })();
 </script>
 

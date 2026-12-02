@@ -772,6 +772,46 @@
   form.lead.sent p { color: var(--on-dark); margin: 0; }
   @media (max-width: 560px) { form.lead .lf2 { grid-template-columns: 1fr; } form.lead .btn { justify-self: stretch; } }
 </style>
+<style>
+  .toc { position: sticky; top: var(--toc-top, 70px); z-index: 15; padding: 6px max(12px, 2vw) 0; pointer-events: none; }
+  .toc .wrap { pointer-events: auto; display: flex; gap: .4rem; align-items: center; overflow-x: auto; scrollbar-width: none; padding: .45rem .6rem; border-radius: 16px;
+    background: rgba(255, 255, 255, .86); border: 1px solid rgba(15, 76, 92, .12); box-shadow: 0 8px 24px -14px rgba(15, 50, 60, .35); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  .toc .wrap::-webkit-scrollbar { display: none; }
+  .toc span { font: 600 .78rem/1 var(--font-ui); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); white-space: nowrap; padding: 0 .4rem 0 .2rem; }
+  .toc a { flex: none; white-space: nowrap; text-decoration: none; font: 600 .92rem/1 var(--font-ui); color: var(--petrol); padding: .55rem .85rem; border-radius: 999px; }
+  .toc a:hover { background: rgba(15, 76, 92, .08); }
+  .toc a.on { background: var(--petrol); color: #fff; }
+  main section h2[id] { scroll-margin-top: calc(var(--toc-top, 70px) + 90px); }
+  .ftabs { display: flex; gap: .45rem; flex-wrap: wrap; margin: 0 0 1.4rem; }
+  .ftabs button { cursor: pointer; border: 1px solid rgba(15, 76, 92, .18); background: rgba(255, 255, 255, .7); color: var(--petrol); font: 600 .95rem/1.2 var(--font-ui); padding: .6rem 1rem; border-radius: 999px; text-align: left; }
+  .ftabs button[aria-selected="true"] { background: var(--petrol); color: #fff; border-color: var(--petrol); }
+  .ft-on article.feature[hidden] { display: none; }
+  .ft-on article.feature { margin-top: 0; padding-top: 0; border-top: 0; }
+  details.lead-d > summary { list-style: none; cursor: pointer; display: inline-flex; margin-top: 1.4rem; }
+  details.lead-d > summary::-webkit-details-marker { display: none; }
+  details.lead-d[open] > summary { display: none; }
+  @media (max-width: 760px) {
+    .toc span { display: none; }
+    .toc a { font-size: .88rem; padding: .5rem .75rem; }
+    .ftabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; }
+    .ftabs::-webkit-scrollbar { display: none; }
+    .ftabs button { flex: none; white-space: nowrap; }
+    .related, .mods, .mm-trades, .gl { display: flex !important; flex-wrap: nowrap !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: .8rem; margin-inline: -1rem; padding: .2rem 1rem 1rem; scrollbar-width: none; }
+    .related::-webkit-scrollbar, .mods::-webkit-scrollbar, .mm-trades::-webkit-scrollbar, .gl::-webkit-scrollbar { display: none; }
+    .related > a, .gl > a { flex: 0 0 78%; scroll-snap-align: start; }
+    .mods > .mg { flex: 0 0 84%; scroll-snap-align: start; }
+    .mm-trades > a { flex: none; scroll-snap-align: start; }
+    .more { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: .8rem; margin-inline: -1rem; padding: .2rem 1rem 1rem; scrollbar-width: none; }
+    .more::-webkit-scrollbar { display: none; }
+    .more > div { flex: 0 0 72%; scroll-snap-align: start; }
+    .mods-c, .plans { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: .8rem; margin-inline: -1rem; padding: .2rem 1rem 1rem; scrollbar-width: none; }
+    .mods-c::-webkit-scrollbar, .plans::-webkit-scrollbar { display: none; }
+    .mods-c > div, .plans > * { flex: 0 0 82%; scroll-snap-align: start; }
+  }
+  details.carte-d > summary { cursor: pointer; list-style: none; display: inline-flex; margin: 0 0 1.2rem; }
+  details.carte-d > summary::-webkit-details-marker { display: none; }
+  details.carte-d[open] > summary { display: none; }
+</style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="mark" viewBox="0 0 34 24">
@@ -810,6 +850,7 @@
       </div>
     </div>
   </section>
+<nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#pb" data-toc="pb">Pourquoi</a><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">En bref</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
 
   <section class="band white" aria-labelledby="pb">
     <div class="wrap">
@@ -917,8 +958,7 @@
         <details><summary>Faut-il remplir le planning après chaque étape ?</summary><p>Non. Une étape signée sur l'OF ou l'OM est terminée sur le planning, avec sa date réelle. Il ne reste qu'à donner l'avancement des étapes en cours si vous le souhaitez.</p></details>
       </div>
     </div>
-  </section>
-  <section class="band" aria-labelledby="rel">
+  </section>  <section class="band" aria-labelledby="rel">
     <div class="wrap">
       <div class="head"><h2 id="rel">Les autres modules d'Azimys.</h2><p>Azimys est modulable : vous activez seulement ce dont vous avez besoin, et vous en ajoutez quand vous voulez. <a href="tarifs.html">Voir les tarifs</a>.</p></div>
       <div class="mods"><div class="mg"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg>Stock et achats</h3><a href="logiciel-gestion-de-stock.html"><b>Magasin</b><em>dès 19 €</em><span>Articles, lots et n° de série, péremptions, emplacements, inventaires.</span></a><a href="logiciel-achats-fournisseurs.html"><b>Achats</b><em>dès 9 €</em><span>Commandes fournisseurs, manquants, réceptions sur certificat.</span></a></div><div class="mg"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/></svg>Ventes et facturation</h3><a href="logiciel-devis-commandes.html"><b>Devis et commandes</b><em>dès 15 €</em><span>Devis, commandes clients, réparations, stock réservé.</span></a><a href="logiciel-bon-de-livraison.html"><b>Bons de livraison</b><em>dès 5 €</em><span>Livraisons complètes ou partielles, avec les lots livrés.</span></a><a href="logiciel-facturation.html"><b>Facturation</b><em>dès 9 €</em><span>Factures, avoirs, échéances, relances, journal des ventes.</span></a></div><div class="mg"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="6.6"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>Production et atelier</h3><a href="logiciel-ordre-de-fabrication.html"><b>Atelier : OF et OM</b><em>dès 19 €</em><span>Ordres de fabrication, gammes, nomenclatures, travaux signés.</span></a><a href="logiciel-suivi-activite.html"><b>Suivi d'activité</b><em>dès 5 €</em><span>Équipements reçus et expédiés, historique par n° de série.</span></a></div><div class="mg"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Qualité et certificats</h3><a href="logiciel-qualite-non-conformites.html"><b>Qualité</b><em>dès 15 €</em><span>Non-conformités, rapports d'inspection, tableau SQDP.</span></a><a href="coc-form1-bon-de-livraison.html"><b>Certificats de conformité et EASA Form 1</b><em>dès 14 €</em><span>Certificats de conformité et Form 1, signés par le personnel habilité.</span></a></div><div class="mg"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M15.6 14.1c3 .2 5.4 2.7 5.4 5.9"/></svg>Personnel</h3><a href="planning-conges-competences.html"><b>Planning et congés</b><em>dès 9 €</em><span>Congés, absences, demandes à valider, solde de chacun.</span></a><a href="logiciel-matrice-competences.html"><b>Matrice de compétences</b><em>dès 5 €</em><span>Le niveau de chacun sur chaque savoir-faire.</span></a><a href="logiciel-suivi-formations.html"><b>Formations</b><em>dès 9 €</em><span>Validités, recyclages et alertes avant expiration.</span></a></div><div class="mg"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Moyens</h3><a href="logiciel-suivi-etalonnage.html"><b>Outillage étalonné</b><em>dès 15 €</em><span>Échéances d'étalonnage, sorties, étiquettes QR.</span></a><a href="logiciel-gestion-parc-automobile.html"><b>Parc automobile</b><em>dès 8 €</em><span>Contrôles techniques, entretiens, coûts, frais de déplacement.</span></a></div></div>
@@ -928,7 +968,7 @@
     <div class="wrap contact">
       <div><h2 id="ct">Essayez Azimys.</h2><p>La démo s'ouvre tout de suite, sans inscription, avec des données d'exemple. Pour une présentation de 15 minutes en visio, ou un essai avec vos propres données, laissez vos coordonnées : nous vous répondons au plus vite.</p>
         <div class="cta"><a class="btn btn-main" href="demo.html">Essayer la démo</a><a class="btn" href="mailto:contact@azimys.com?subject=Azimys">Écrire à contact@azimys.com</a></div></div>
-      <form class="card lead" id="lead" novalidate data-demo="demo.html">
+      <details class="lead-d"><summary class="btn btn-main">Demander une démo en visio</summary><form class="card lead" id="lead" novalidate data-demo="demo.html">
         <h3>Demander une démo</h3>
         <div class="lf2"><label>Nom et prénom<input name="nom" autocomplete="name" maxlength="120" required></label><label>Entreprise<input name="societe" autocomplete="organization" maxlength="160"></label></div>
         <div class="lf2"><label>E-mail<input name="email" type="email" autocomplete="email" maxlength="200" required></label><label><b>Téléphone <i>(facultatif)</i></b><input name="tel" type="tel" autocomplete="tel" maxlength="30"></label></div>
@@ -938,7 +978,7 @@
         <p class="lead-err" role="alert"></p>
         <button class="btn btn-main" type="submit">Envoyer ma demande</button>
         <p class="lead-note">Vos coordonnées servent seulement à vous répondre : ni revendues, ni cédées. <a href="mentions-legales.html#confidentialite">Confidentialité</a></p>
-      </form>
+      </form></details>
     </div>
   </section>
 </main>
@@ -992,6 +1032,42 @@
   var r = '', s = '';
   try { r = document.referrer ? new URL(document.referrer).hostname : ''; s = new URLSearchParams(location.search).get('utm_source') || ''; } catch (e) {}
   try { fetch(API + '/api/site/vue', { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ p: location.pathname + location.hash, r: r, s: s }) }).catch(function () {}); } catch (e) {}
+})();
+</script>
+<script>
+(function () {
+  var top = document.querySelector('header.top'), toc = document.querySelector('.toc');
+  var fit = function () { if (top) document.documentElement.style.setProperty('--toc-top', top.offsetHeight + 'px'); };
+  fit(); addEventListener('resize', fit);
+  /* The functions in tabs: one shown at a time, the others one click away. */
+  [].forEach.call(document.querySelectorAll('#fonctions > .wrap'), function (w) {
+    var arts = [].slice.call(w.querySelectorAll(':scope > article.feature'));
+    if (arts.length < 2) return;
+    var bar = document.createElement('div'); bar.className = 'ftabs'; bar.setAttribute('role', 'tablist');
+    arts.forEach(function (a, i) {
+      var h = a.querySelector('h3'), b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = (h ? h.textContent : 'Fonction ' + (i + 1)).replace(/[.\s]+$/, '');
+      b.setAttribute('aria-selected', i ? 'false' : 'true');
+      b.addEventListener('click', function () {
+        arts.forEach(function (x, j) { x.hidden = j !== i; bar.children[j].setAttribute('aria-selected', j === i ? 'true' : 'false'); });
+        b.scrollIntoView({ block: 'nearest', inline: 'center' });
+      });
+      bar.appendChild(b); a.hidden = i > 0;
+    });
+    arts[0].parentNode.insertBefore(bar, arts[0]); w.classList.add('ft-on');
+  });
+  /* The form: open on a large screen, one button away on a phone. */
+  var d = document.querySelector('details.lead-d');
+  if (d && matchMedia('(min-width: 981px)').matches) d.open = true;
+  if (!toc || !('IntersectionObserver' in window)) return;
+  var links = [].slice.call(toc.querySelectorAll('a')), seen = {};
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { seen[e.target.getAttribute('aria-labelledby')] = e.isIntersecting; });
+    var cur = links.filter(function (a) { return seen[a.getAttribute('data-toc')]; })[0];
+    links.forEach(function (a) { a.classList.toggle('on', a === cur); });
+    if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  links.forEach(function (a) { var h = document.getElementById(a.getAttribute('data-toc')), s = h && h.closest('section'); if (s) io.observe(s); });
 })();
 </script>
 
