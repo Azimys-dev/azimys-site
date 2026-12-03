@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Planifiez l'atelier sans tableau Excel : étapes, dates prévues et réelles, personne assignée, avancement en %, blocages, charge et capacité de l'équipe.">
+<meta name="description" content="Planifiez l'atelier sans tableau Excel : projets, OF, OM et tâches dans un Gantt, personne assignée, avancement, blocages, charge de chacun semaine par semaine.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect x='1' y='1' width='32' height='32' rx='7' fill='%23145a6e'/%3E%3Ccircle cx='17' cy='17' r='10' fill='none' stroke='%23fff' stroke-width='1.6' opacity='.45'/%3E%3Cg transform='rotate(35 17 17)'%3E%3Cpath d='M17 6l4 11h-8z' fill='%23fff'/%3E%3Cpath d='M17 28l-4-11h8z' fill='%23f3f5f4' opacity='.8'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="canonical" href="https://azimys.com/logiciel-planification-atelier.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Azimys">
 <meta property="og:title" content="La planification de l'atelier, sans tableau Excel">
-<meta property="og:description" content="Planifiez l'atelier sans tableau Excel : étapes, dates prévues et réelles, personne assignée, avancement en %, blocages, charge et capacité de l'équipe.">
+<meta property="og:description" content="Planifiez l'atelier sans tableau Excel : projets, OF, OM et tâches dans un Gantt, personne assignée, avancement, blocages, charge de chacun semaine par semaine.">
 <meta property="og:url" content="https://azimys.com/logiciel-planification-atelier.html">
 <meta property="og:image" content="https://azimys.com/assets/og/logiciel-planification-atelier.jpg">
 <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="fr_FR">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Azimys", "item": "https://azimys.com/"}, {"@type": "ListItem", "position": 2, "name": "Planification de l'atelier", "item": "https://azimys.com/logiciel-planification-atelier.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "La planification est-elle un module à part ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, elle fait partie du module Atelier : OF et OM, dès 19 € TTC par mois de 1 à 3 utilisateurs. Avec le module Planning et congés, les absences sont déduites de la capacité."}}, {"@type": "Question", "name": "Peut-on déplacer les barres à la souris ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas pour l'instant : un clic sur une étape ouvre ses dates, sa personne et ses heures, et le planning se redessine aussitôt. « Planifier » enchaîne toutes les étapes d'un dossier en une fois."}}, {"@type": "Question", "name": "La capacité tient-elle compte des machines ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. La capacité est celle de l'équipe : les personnes, leurs heures par jour, les jours ouvrés, les fériés et les absences."}}, {"@type": "Question", "name": "Faut-il remplir le planning après chaque étape ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Une étape signée sur l'OF ou l'OM est terminée sur le planning, avec sa date réelle. Il ne reste qu'à donner l'avancement des étapes en cours si vous le souhaitez."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "La planification est-elle un module à part ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, elle fait partie du module Atelier : OF et OM, dès 19 € TTC par mois de 1 à 3 utilisateurs. Avec le module Planning et congés, les absences sont déduites de la capacité."}}, {"@type": "Question", "name": "Peut-on déplacer les barres à la souris ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas pour l'instant : un clic sur une étape ouvre ses dates, sa personne et ses heures, et le planning se redessine aussitôt. « Planifier » enchaîne toutes les étapes d'un dossier en une fois."}}, {"@type": "Question", "name": "La capacité tient-elle compte des machines ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. La capacité est celle de l'équipe : les personnes, leurs heures par semaine, les jours ouvrés, les fériés et les absences."}}, {"@type": "Question", "name": "Peut-on planifier autre chose que des OF et des OM ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui : une tâche (rangement, inventaire, formation au poste…) se planifie comme une étape, avec sa personne, ses dates et ses heures, seule ou dans un projet. Elle compte dans la charge de la personne."}}, {"@type": "Question", "name": "Faut-il remplir le planning après chaque étape ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Une étape signée sur l'OF ou l'OM est terminée sur le planning, en vert. Il ne reste qu'à donner l'avancement des étapes en cours si vous le souhaitez."}}]}</script>
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <title>Logiciel de planification d'atelier, Gantt et charge · Azimys</title>
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -834,8 +834,8 @@
       <div>
         <p class="crumbs"><a href="./">Azimys</a> › Planification de l'atelier</p>
         <h1 id="h1">Planifiez l'atelier sans tableau Excel.</h1>
-        <p class="kicker">Gantt, avancement, personne assignée, charge et capacité.</p>
-        <p class="lead">Dans Azimys, chaque étape d'un ordre de fabrication ou de maintenance reçoit <b>ses dates, la personne qui la fait et ses heures</b>. Le planning se dessine tout seul : le prévu, le réel, l'avancement en pourcentage, ce qui bloque, et la charge de la semaine face aux heures disponibles de l'équipe.</p>
+        <p class="kicker">Projets, OF, OM et tâches, avancement, charge de chacun.</p>
+        <p class="lead">Dans Azimys, chaque étape d'un ordre de fabrication ou de maintenance, et chaque tâche de l'atelier (rangement, inventaire, formation…), reçoit <b>ses dates, la personne qui la fait et ses heures</b>. Le planning se dessine tout seul : les projets, l'avancement en pourcentage, ce qui bloque, et la charge de chacun semaine par semaine face à ses heures disponibles.</p>
         <div class="cta">
           <a class="btn btn-main" href="demo.html#activite:aero/planif">Essayer la planification</a>
           <a class="btn" href="#fonctions">Voir les fonctions</a>
@@ -843,10 +843,11 @@
         <p class="proof">Compris dans le module Atelier : OF et OM, dès 19 € TTC par mois de 1 à 3 utilisateurs.</p>
       </div>
       <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">OF-26-0031</span>Usinage des supports</span><span class="pill p-ok">Terminée</span><span class="sub">Prévu 3 j, fait en 3 j</span></div>
+        <div class="ui-row"><span><span class="r">OF-26-0031</span>Usinage des supports</span><span class="pill p-ok">Terminée 100 %</span><span class="sub">En vert, à sa place</span></div>
         <div class="ui-row"><span><span class="r">OF-26-0031</span>Assemblage, JM</span><span class="pill p-warn">En cours 40 %</span><span class="sub">14 h prévues, fin jeudi</span></div>
         <div class="ui-row"><span><span class="r">OM-26-0015</span>Remontage, CR</span><span class="pill p-bad">Bloquée</span><span class="why">Attente de pièces</span></div>
-        <div class="ui-row"><span><b>Charge de la semaine</b></span><span class="pill p-ok">82 %</span><span class="sub">115 h prévues pour 140 h disponibles</span></div>
+        <div class="ui-row"><span><span class="r">Tâche</span>Rangement du magasin, LD</span><span class="pill p-warn">50 %</span><span class="sub">14 h prévues</span></div>
+        <div class="ui-row"><span><b>Semaine 50</b></span><span class="pill p-ok">82 %</span><span class="sub">115 h prévues pour 140 h disponibles</span></div>
       </div>
     </div>
   </section>
@@ -876,32 +877,32 @@
 
       <article class="feature">
         <div class="f-text">
-          <h3>Le prévu et le réel sur la même ligne.</h3>
-          <p>Chaque étape a sa barre prévue, remplie selon son avancement, et sa barre réelle, du début du travail à la signature. Le délai du dossier est marqué d'un losange. En rouge, ce qui est en retard ou bloqué, avec le motif écrit à côté.</p>
-          <ul><li>Par projet, par dossier et par étape</li><li>Vue par jours ou par semaines</li><li>Filtres : en cours, en retard, à planifier, par personne</li></ul>
+          <h3>Projets, OF, OM et tâches dans un seul Gantt.</h3>
+          <p>Un projet a son début, sa fin et son avancement. Vous y mettez les OF, les OM et les tâches que vous voulez, dans l'ordre voulu. Ce qui n'est ni un OF ni un OM se planifie aussi : rangement, inventaire, formation au poste. Une étape finie passe en vert à 100 % et reste à sa place ; en rouge, ce qui est en retard ou bloqué, avec le motif écrit à côté.</p>
+          <ul><li>Projets, dossiers, étapes et tâches</li><li>Vue par jours ou par semaines, sur toute la largeur de l'écran</li><li>Un clic sur une ligne libre crée une tâche ce jour-là</li></ul>
         </div>
-        <figure class="shot-f"><img src="assets/planification-gantt.webp" width="1400" height="1261" alt="Diagramme de Gantt de l'atelier dans Azimys : étapes prévues et réelles, avancement, blocage en rouge" loading="lazy"></figure>
+        <figure class="shot-f"><img src="assets/planification-gantt.webp" width="1294" height="1175" alt="Diagramme de Gantt de l'atelier dans Azimys : projet, OF, tâches, avancement, blocage en rouge" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
-          <h3>L'avancement d'un coup d'œil.</h3>
-          <p>En tête du planning : les étapes en retard ou bloquées, les délais tenus sur 90 jours, les heures réalisées face aux heures prévues, et un anneau qui montre l'avancement de tout l'atelier. Juste à côté, la charge de chacun cette semaine : un clic sur une personne n'affiche que ses étapes.</p>
-          <ul><li>Avancement global en pourcentage</li><li>Charge par personne, semaine en cours</li><li>Délais tenus, heures prévues et réalisées</li></ul>
+          <h3>La semaine de toute l'équipe, d'un coup d'œil.</h3>
+          <p>Choisissez la semaine : les étapes en retard ou bloquées, les délais tenus sur 90 jours, les heures réalisées face aux heures prévues et la charge de l'atelier se mettent à jour. L'anneau montre l'avancement : un clic sur une couleur liste ce qu'il y a derrière. À côté, la charge de l'équipe : qui est surchargé, bien chargé ou disponible, les plus chargés d'abord, et toute l'équipe dans une fenêtre, même à 50 personnes.</p>
+          <ul><li>Semaine choisie en haut de la page</li><li>Surchargés, bien chargés, disponibles</li><li>Absences écrites sous le nom : congés, RTT, formation</li></ul>
         </div>
-        <figure class="shot-f"><img src="assets/planification-charge.webp" width="1400" height="746" alt="Indicateurs de l'atelier dans Azimys : anneau d'avancement et charge de chaque personne" loading="lazy"></figure>
+        <figure class="shot-f"><img src="assets/planification-charge.webp" width="1294" height="638" alt="Semaine de l'atelier dans Azimys : indicateurs, anneau d'avancement et charge de chaque personne" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
-          <h3>La charge face à la capacité, absences déduites.</h3>
-          <p>La capacité de chaque semaine, c'est le nombre de personnes multiplié par les heures par jour (7 h par défaut, réglable) et par les jours ouvrés, moins les jours fériés et les absences du Planning. La charge, ce sont les heures prévues qui restent. Une semaine qui déborde se voit tout de suite.</p>
-          <ul><li>Fériés et congés pris en compte</li><li>Heures restantes réparties sur les jours ouvrés</li><li>Semaine surchargée en rouge</li></ul>
+          <h3>Une charge réaliste : 39 h, c'est 39 h.</h3>
+          <p>Vous réglez les heures par semaine de l'atelier (39 h, 35 h…). Chaque personne fait ses étapes et ses tâches l'une après l'autre, jamais plus que ses heures du jour : ce qui ne tient pas passe aux jours suivants. Les fériés et les absences du Planning sont déduits de la capacité, et la semaine le signale (« 2 abs. », le détail au survol).</p>
+          <ul><li>Heures par semaine réglables</li><li>Fériés et congés pris en compte</li><li>Une semaine qui déborde se voit tout de suite</li></ul>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-total"><span>Semaine 50</span><strong class="num">115 h / 140 h</strong></div>
-          <div class="month"><b>Capacité</b><span>5 personnes × 7 h × 5 jours, une semaine de congé</span><em>140 h</em></div>
-          <div class="month"><b>Charge</b><span>Heures prévues qui restent</span><em>115 h</em></div>
+          <div class="month"><b>Capacité</b><span>4 personnes à 35 h, une en congé</span><em>140 h</em></div>
+          <div class="month"><b>JM</b><span>Deux tâches dans la semaine, à temps plein</span><em>35 h</em></div>
           <div class="month"><b>Semaine 51</b><span>Deux jours fériés</span><em>98 %</em></div>
         </div>
       </article>
@@ -909,7 +910,7 @@
       <article class="feature">
         <div class="f-text">
           <h3>Des étapes à votre main.</h3>
-          <p>Un clic sur une étape : dates prévues, personne, heures, avancement, date de début réel, motif de blocage. Ajoutez une étape où vous voulez, renommez-la, retirez-la tant qu'elle n'est pas signée. « Planifier » sur un dossier enchaîne ses étapes à partir d'une date, d'après leurs heures.</p>
+          <p>Un clic sur une étape ou une tâche : dates prévues, personne, heures, avancement, motif de blocage. À 100 %, elle est terminée. Ajoutez une étape où vous voulez, renommez-la, retirez-la tant qu'elle n'est pas signée. « Planifier » sur un dossier enchaîne ses étapes à partir d'une date, d'après leurs heures.</p>
           <ul><li>Étapes ajoutées, renommées ou retirées</li><li>Contrôle interruptif possible après une étape</li><li>Signature de l'étape depuis le planning</li></ul>
         </div>
         <div class="ui" aria-hidden="true">
@@ -940,7 +941,7 @@
       <ul class="checks">
         <li>Ce qui est en retard, et depuis quand</li>
         <li>Ce qui est bloqué, et pourquoi</li>
-        <li>Qui fait quoi cette semaine</li>
+        <li>Qui fait quoi cette semaine, et qui est disponible</li>
         <li>L'avancement de chaque dossier et de tout l'atelier</li>
         <li>Si la charge tient dans la capacité de l'équipe</li>
         <li>Les délais tenus sur les 90 derniers jours</li>
@@ -954,8 +955,9 @@
       <div class="faq">
         <details><summary>La planification est-elle un module à part ?</summary><p>Non, elle fait partie du module Atelier : OF et OM, dès 19 € TTC par mois de 1 à 3 utilisateurs. Avec le module Planning et congés, les absences sont déduites de la capacité.</p></details>
         <details><summary>Peut-on déplacer les barres à la souris ?</summary><p>Pas pour l'instant : un clic sur une étape ouvre ses dates, sa personne et ses heures, et le planning se redessine aussitôt. « Planifier » enchaîne toutes les étapes d'un dossier en une fois.</p></details>
-        <details><summary>La capacité tient-elle compte des machines ?</summary><p>Non. La capacité est celle de l'équipe : les personnes, leurs heures par jour, les jours ouvrés, les fériés et les absences.</p></details>
-        <details><summary>Faut-il remplir le planning après chaque étape ?</summary><p>Non. Une étape signée sur l'OF ou l'OM est terminée sur le planning, avec sa date réelle. Il ne reste qu'à donner l'avancement des étapes en cours si vous le souhaitez.</p></details>
+        <details><summary>La capacité tient-elle compte des machines ?</summary><p>Non. La capacité est celle de l'équipe : les personnes, leurs heures par semaine, les jours ouvrés, les fériés et les absences.</p></details>
+        <details><summary>Peut-on planifier autre chose que des OF et des OM ?</summary><p>Oui : une tâche (rangement, inventaire, formation au poste…) se planifie comme une étape, avec sa personne, ses dates et ses heures, seule ou dans un projet. Elle compte dans la charge de la personne.</p></details>
+        <details><summary>Faut-il remplir le planning après chaque étape ?</summary><p>Non. Une étape signée sur l'OF ou l'OM est terminée sur le planning, en vert. Il ne reste qu'à donner l'avancement des étapes en cours si vous le souhaitez.</p></details>
       </div>
     </div>
   </section>  <section class="band" aria-labelledby="rel">
