@@ -1398,6 +1398,10 @@ details.panel.cv-raw { padding: .8rem 1rem; }
   @media (max-width: 560px) { .pj-new { grid-template-columns: 1fr 1fr; } .pj-new input[data-pjn="nom"] { grid-column: 1 / -1; } }
   .pj-new input, .pj-new select { font: inherit; padding: .6rem .75rem; border-radius: 12px; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface, #fff) 70%, transparent); color: inherit; min-width: 0; }
   .pj-new input:focus, .pj-new select:focus { outline: 2px solid var(--accent, #145a6e); outline-offset: 0; }
+  /* The Atelier's dossiers and planning sit in their own boxes: same space between panels as the rest of a page (03/12/2026). */
+  #at-dossiers, #at-plan { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
+  #at-plan > * { margin-bottom: 0; }
+  #at-dossiers[hidden], #at-plan[hidden] { display: none; }
 </style>
 <style id="az-theme">/* Azimys theme: frosted glass over a soft petrol background (asked by Xavier on 11/11/2026, from his glassy dashboard reference).
    Same logo, same colours (petrol accent; green, orange and red states), same fonts. Loaded after extra.css, and in the
