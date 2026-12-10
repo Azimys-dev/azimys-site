@@ -1,0 +1,143 @@
+# Azimys
+
+> Azimys est un ERP simple et complet, logiciel de gestion modulable pour TPE et PME françaises : stock et lots, devis et commandes, achats, bons de livraison, facturation et facture électronique, ordres de fabrication et de maintenance, planification de l'atelier, outillage étalonné, planning et congés, matrice de compétences, formations, qualité et non-conformités, parc automobile. En ligne (hébergé en France) ou installé chez le client. Prêt pour les ateliers exigeants : aéronautique (Part 145, 21G), défense, industrie.
+
+- Éditeur : Xavier SOL-DURIO EI, nom commercial Azimys, SIREN 879 466 290, Paris. Contact : contact@azimys.com
+- Prix par mois, tous modules compris : 24,90 € TTC de 1 à 3 utilisateurs, 49,90 € de 4 à 9, 119,90 € de 10 à 30, sur devis au-delà ; Facturation seule 9,90 € TTC par mois (TVA non applicable, article 293 B du CGI).
+- Démo gratuite sans inscription : https://azimys.com/demo.html
+
+## Découvrir Azimys
+
+- [Comment fonctionne Azimys](https://azimys.com/comment-ca-marche.html): En ligne ou chez vous, vos fichiers repris, opérationnel en une journée.
+- [Un QR code sur tout, une fiche pour tout](https://azimys.com/etiquettes-qr-codes.html): Un QR code sur tout : la fiche et son état en couleur, au téléphone.
+- [Prêt pour un audit, quel que soit votre métier](https://azimys.com/pret-pour-un-audit.html): Traçabilité, outillage, travaux visés, formations : tout est enregistré.
+- [Questions fréquentes sur Azimys](https://azimys.com/questions-frequentes.html): Prix, données, reprise de vos fichiers, engagement.
+
+## Tarifs
+
+- [Tarifs d'Azimys : tout compris, dès 24,90 € TTC par mois](https://azimys.com/tarifs.html): Les 15 modules compris, un prix selon la taille de votre équipe.
+
+## Modules
+
+- [Gestion de stock, lot par lot](https://azimys.com/logiciel-gestion-de-stock.html): Articles, lots et n° de série, péremptions, emplacements, inventaires.
+- [Achats : des manquants à la réception](https://azimys.com/logiciel-achats-fournisseurs.html): Commandes fournisseurs, manquants, réceptions sur certificat.
+- [Devis et commandes : chaque commande sait où elle en est](https://azimys.com/logiciel-devis-commandes.html): Devis, commandes clients, réparations, stock réservé.
+- [Bons de livraison : les bons lots, sans ressaisie](https://azimys.com/logiciel-bon-de-livraison.html): Livraisons complètes ou partielles, avec les lots livrés.
+- [Facturation et facture électronique, 9,90 € TTC par mois](https://azimys.com/logiciel-facturation.html): Factures, avoirs, échéances, relances, journal des ventes.
+- [Atelier : OF et dossiers de travaux signés](https://azimys.com/logiciel-ordre-de-fabrication.html): Ordres de fabrication, gammes, nomenclatures, travaux signés.
+- [Suivi d'activité : chaque équipement, chaque passage](https://azimys.com/logiciel-suivi-activite.html): Équipements reçus et expédiés, historique par n° de série.
+- [Non-conformités, inspections et SQDP au même endroit](https://azimys.com/logiciel-qualite-non-conformites.html): Non-conformités, rapports d'inspection, tableau SQDP.
+- [CoC, EASA Form 1 et bons de livraison, sans ressaisie](https://azimys.com/coc-form1-bon-de-livraison.html): Certificats de conformité et Form 1, signés par le personnel habilité.
+- [Planning, compétences et formations de votre équipe](https://azimys.com/planning-conges-competences.html): Congés, absences, demandes à valider, solde de chacun.
+- [Matrice de compétences : qui sait faire quoi](https://azimys.com/logiciel-matrice-competences.html): Le niveau de chacun sur chaque savoir-faire.
+- [Formations : aucune habilitation ne passe la date](https://azimys.com/logiciel-suivi-formations.html): Validités, recyclages et alertes avant expiration.
+- [Logiciel de gestion d'étalonnage des instruments de mesure](https://azimys.com/logiciel-suivi-etalonnage.html): Échéances d'étalonnage, sorties, étiquettes QR.
+- [Le parc automobile de l'entreprise, sans oubli](https://azimys.com/logiciel-gestion-parc-automobile.html): Contrôles techniques, entretiens, coûts, frais de déplacement.
+
+## Solutions
+
+- [Un ERP simple, moderne et facile à prendre en main](https://azimys.com/erp-simple-pme.html): Un logiciel de gestion moderne et facile, module par module.
+- [Gestion commerciale : du devis à la facture](https://azimys.com/logiciel-gestion-commerciale.html): Du devis à la facture, avec le stock à jour.
+- [Traçabilité des numéros de lot, de la matière au client](https://azimys.com/logiciel-tracabilite-lots.html): Du fournisseur au client, rappel de lot en un clic.
+- [La planification de l'atelier, sans tableau Excel](https://azimys.com/logiciel-planification-atelier.html): Projets, OF, OM et tâches en Gantt, charge de chacun.
+
+## Par métier
+
+- [Azimys pour l'aéronautique et les ateliers exigeants](https://azimys.com/logiciel-aeronautique-part-145.html): Travaux visés, outillage relié aux dossiers, Form 1.
+- [Azimys pour les ateliers d'usinage et de mécanique de précision](https://azimys.com/logiciel-gestion-usinage.html): OF et gammes, matière certifiée, outillage étalonné, CoC.
+- [Azimys pour la maintenance industrielle](https://azimys.com/logiciel-maintenance-industrielle.html): Réparations à l'atelier ou sur site, pièces, habilitations.
+- [Azimys pour les savonneries et les fabricants de cosmétiques](https://azimys.com/logiciel-gestion-cosmetique-savonnerie.html): Fabrication par lots, matières tracées, revendeurs.
+- [Azimys pour les menuiseries et les agenceurs](https://azimys.com/logiciel-gestion-menuiserie.html): Devis, meubles fabriqués par OF, stock de bois, pose.
+- [Azimys pour les plombiers, chauffagistes et électriciens](https://azimys.com/logiciel-gestion-plomberie-chauffage.html): Devis, chantiers, dépôt et camions, habilitations.
+- [Azimys pour les garages automobiles](https://azimys.com/logiciel-gestion-garage.html): Réparations des véhicules clients, pièces, devis, factures.
+- [Azimys pour les épiceries et les commerces alimentaires](https://azimys.com/logiciel-gestion-epicerie.html): Produits frais et dates limites, vrac, livraisons.
+- [Azimys pour les cavistes et les épiceries fines](https://azimys.com/logiciel-gestion-cave-a-vin.html): Stock par millésime et par lot, coffrets, clients pros.
+- [Azimys pour les boutiques de vêtements](https://azimys.com/logiciel-gestion-boutique-vetements.html): Stock par taille, collections, tenues brodées pour les entreprises.
+- [Azimys pour les boulangeries-pâtisseries](https://azimys.com/logiciel-gestion-boulangerie.html): Matières et dates limites, commandes des entreprises.
+- [Azimys pour les restaurants et les traiteurs](https://azimys.com/logiciel-gestion-restaurant-traiteur.html): Produits frais, fournisseurs, traiteur, planning.
+- [Azimys pour les brasseries artisanales](https://azimys.com/logiciel-gestion-brasserie-artisanale.html): Brassins en OF, lots et dates, livraisons aux bars.
+- [Azimys pour les sociétés d'ambulances](https://azimys.com/logiciel-gestion-ambulance.html): Véhicules et contrôles, consommables, AFGSU, planning.
+- [Azimys pour les entreprises de nettoyage et de propreté](https://azimys.com/logiciel-gestion-entreprise-nettoyage.html): Contrats mensuels, planning des agents, produits par site.
+- [La facturation d'un atelier aéronautique, sans ressaisie](https://azimys.com/logiciel-facturation-atelier-aeronautique.html): Facturez réparations et pièces depuis l'OM et le bon de livraison, avec Form 1 et CoC, TVA des compagnies aériennes et facture électronique.
+- [Le magasin d'un atelier aéronautique, lot par lot](https://azimys.com/logiciel-gestion-stock-atelier-aeronautique.html): Stock aéronautique par lot et numéro de série : Form 1 et CoC à réception, quarantaine, péremption des mastics et primaires, réservations par commande.
+- [Le planning des congés d'un atelier aéronautique](https://azimys.com/planning-conges-atelier-aeronautique.html): Congés et absences des techniciens d'un atelier Part 145, demandes à valider, soldes de congés payés, formations et habilitations à suivre.
+- [Facturer les pièces usinées, livraison par livraison](https://azimys.com/logiciel-facturation-usinage.html): Facturation d'un atelier d'usinage : factures depuis les livraisons partielles, CoC, références des clients donneurs d'ordre, export UE, échéances.
+- [Le stock matière d'un atelier d'usinage, coulée par coulée](https://azimys.com/logiciel-gestion-stock-usinage.html): Stock d'un atelier d'usinage : barres et plats par lot et par coulée, certificat matière 3.1 à réception, matière réservée pour les OF, inventaire.
+- [Le planning des congés d'un atelier d'usinage](https://azimys.com/planning-conges-usinage.html): Congés et absences des régleurs, programmeurs et opérateurs d'un atelier d'usinage, demandes à valider, soldes de congés payés, fermeture d'août.
+- [Facturer chaque réparation, pièces et heures comprises](https://azimys.com/logiciel-facturation-maintenance-industrielle.html): Facturez chaque réparation avec ses pièces posées et ses heures : ordres de maintenance, bons de livraison, factures, échéances des clients industriels.
+- [Les pièces détachées d'une équipe de maintenance, sous contrôle](https://azimys.com/logiciel-gestion-stock-maintenance-industrielle.html): Stock de pièces détachées d'une entreprise de maintenance : roulements, joints, moteurs, stock minimum, pièces posées par réparation, stock des camions.
+- [Le planning des techniciens de maintenance](https://azimys.com/planning-conges-maintenance-industrielle.html): Congés, absences et astreintes des techniciens de maintenance : qui est disponible, demandes à valider, habilitations électriques à jour, export Excel.
+- [Facturer les revendeurs d'une savonnerie artisanale](https://azimys.com/logiciel-facturation-cosmetique-savonnerie.html): Facturez vos revendeurs, boutiques et clients pros : savons et cosmétiques livrés par lot, prix par client, export UE, retards de paiement, facture électronique.
+- [Le stock d'une savonnerie, de la matière première au savon](https://azimys.com/logiciel-gestion-stock-cosmetique-savonnerie.html): Stock d'une savonnerie : huiles, beurres et huiles essentielles par lot, savons fabriqués par lot avec leur date, quarantaine, traçabilité vers les revendeurs.
+- [Le planning d'une petite équipe de savonnerie](https://azimys.com/planning-conges-cosmetique-savonnerie.html): Congés et absences d'une petite équipe de fabrication et de vente : saisons des marchés, fêtes de fin d'année, demandes à valider, soldes de congés.
+- [La facturation d'une menuiserie, du devis à la pose](https://azimys.com/logiciel-facturation-menuiserie.html): Facturation d'une menuiserie : du devis accepté à la facture, meubles sur mesure, fabrication et pose, livraisons partielles, échéances des clients.
+- [Le stock d'une menuiserie : panneaux, bois et quincaillerie](https://azimys.com/logiciel-gestion-stock-menuiserie.html): Stock d'une menuiserie : panneaux, bois massif, quincaillerie et chants, réservés pour les meubles à fabriquer, stock minimum, emplacements, inventaire.
+- [Le planning des congés d'une menuiserie](https://azimys.com/planning-conges-menuiserie.html): Congés et absences des menuisiers et poseurs : qui est à l'atelier, qui est en pose, demandes à valider, soldes de congés payés, fermeture d'été.
+- [La facturation d'un plombier, chauffagiste ou électricien](https://azimys.com/logiciel-facturation-plombier-electricien.html): Facturation d'un plombier-chauffagiste ou d'un électricien : devis, interventions et chantiers, fournitures et main-d'œuvre, retards de paiement.
+- [Le stock du dépôt et des camions, enfin à jour](https://azimys.com/logiciel-gestion-stock-plombier-electricien.html): Stock d'un plombier, chauffagiste ou électricien : dépôt et camions, raccords, robinetterie, câbles, stock minimum, pièces posées par chantier.
+- [Le planning des congés d'une entreprise du bâtiment](https://azimys.com/planning-conges-plombier-electricien.html): Congés et absences des plombiers, chauffagistes et électriciens : chantiers à tenir, demandes à valider, habilitations électriques, soldes de congés.
+- [La facturation d'un garage, pièces et main-d'œuvre](https://azimys.com/logiciel-facturation-garage.html): Facturation d'un garage : ordres de réparation, pièces et main-d'œuvre, véhicule et immatriculation, devis, clients particuliers et flottes d'entreprise.
+- [Le stock de pièces d'un garage, sans mauvaise surprise](https://azimys.com/logiciel-gestion-stock-garage.html): Stock de pièces d'un garage : filtres, plaquettes, huiles, pneus, stock minimum, pièces posées par réparation, commandes aux distributeurs.
+- [Le planning des congés d'un garage](https://azimys.com/planning-conges-garage.html): Congés et absences des mécaniciens, carrossiers et de l'accueil d'un garage : demandes à valider, soldes de congés payés, formations, export Excel.
+- [Facturer les clients professionnels d'une épicerie](https://azimys.com/logiciel-facturation-epicerie.html): Facturez restaurants, cantines et entreprises livrés par votre épicerie : bons de livraison, factures regroupées, échéances. Votre caisse reste pour le comptoir.
+- [Le stock d'une épicerie, dates limites comprises](https://azimys.com/logiciel-gestion-stock-epicerie.html): Stock d'une épicerie : produits frais et vrac par lot, DLC et DDM surveillées, premier périmé premier sorti, ventes de la caisse importées, traçabilité.
+- [Le planning des congés d'une épicerie](https://azimys.com/planning-conges-epicerie.html): Congés et absences des vendeurs et préparateurs d'une épicerie : samedis et fêtes, demandes à valider, soldes de congés payés, export Excel.
+- [Facturer les professionnels d'une cave et épicerie fine](https://azimys.com/logiciel-facturation-cave-a-vin.html): Facturez restaurants, entreprises et comités : coffrets de fin d'année, vins livrés par millésime, échéances. Votre caisse reste pour le comptoir.
+- [Le stock d'une cave, millésime par millésime](https://azimys.com/logiciel-gestion-stock-cave-a-vin.html): Stock d'une cave : bouteilles par millésime et par lot, coffrets composés, épicerie fine avec dates, emplacements en cave, ventes de la caisse importées.
+- [Le planning des congés d'une cave et épicerie fine](https://azimys.com/planning-conges-cave-a-vin.html): Congés et absences d'une cave et épicerie fine : fêtes de fin d'année, dégustations et salons, demandes à valider, soldes de congés, export Excel.
+- [Facturer les commandes d'entreprises d'une boutique de vêtements](https://azimys.com/logiciel-facturation-boutique-vetements.html): Facturez les entreprises, clubs et associations : tenues brodées, devis, bons de livraison, factures et échéances. Votre caisse reste pour la boutique.
+- [Le stock d'une boutique de vêtements, taille par taille](https://azimys.com/logiciel-gestion-stock-boutique-vetements.html): Stock d'une boutique : articles par taille et par couleur, collections, réassort, stock minimum, réservés pour les commandes, ventes de la caisse importées.
+- [Le planning des congés d'une boutique de vêtements](https://azimys.com/planning-conges-boutique-vetements.html): Congés et absences des vendeuses et vendeurs d'une boutique : soldes, samedis et fêtes, demandes à valider, soldes de congés payés, export Excel.
+- [Facturer les livraisons d'une boulangerie aux professionnels](https://azimys.com/logiciel-facturation-boulangerie.html): Facturez restaurants, cantines, hôtels et entreprises livrés par votre boulangerie : bons de livraison, factures du mois, échéances. Votre caisse reste au comptoir.
+- [Le stock d'une boulangerie, de la farine à la viennoiserie](https://azimys.com/logiciel-gestion-stock-boulangerie.html): Stock d'une boulangerie : farines, beurre, œufs et chocolat par lot, dates limites, recettes et coût matière, allergènes, ventes de la caisse importées.
+- [Le planning des congés d'une boulangerie-pâtisserie](https://azimys.com/planning-conges-boulangerie.html): Congés et absences des boulangers, pâtissiers et vendeuses : fermeture annuelle, fêtes, apprentis, demandes à valider, soldes de congés payés.
+- [Facturer les prestations traiteur et les repas d'entreprise](https://azimys.com/logiciel-facturation-restaurant.html): Facturez prestations traiteur, repas d'entreprise et séminaires : devis, acomptes, commandes, factures et échéances. La caisse du restaurant reste en salle.
+- [Le stock d'un restaurant, de la chambre froide à l'assiette](https://azimys.com/logiciel-gestion-stock-restaurant.html): Stock d'un restaurant : produits frais par lot et DLC, recettes et coût matière des plats, allergènes, commandes aux fournisseurs, traçabilité.
+- [Le planning des congés d'un restaurant](https://azimys.com/planning-conges-restaurant.html): Congés et absences de la cuisine et de la salle d'un restaurant : saison, fermeture, extras à prévoir, demandes à valider, soldes de congés payés.
+- [Facturer les bars et cavistes d'une brasserie artisanale](https://azimys.com/logiciel-facturation-brasserie-artisanale.html): Facturez bars, cavistes, restaurants et épiceries : bières livrées par lot et par brassin, fûts et cartons, factures regroupées, échéances des clients.
+- [Le stock d'une brasserie, du malt au fût](https://azimys.com/logiciel-gestion-stock-brasserie-artisanale.html): Stock d'une brasserie : malts et houblons par lot, brassins en OF, bières par lot avec leur DDM, fûts et cartons, livraisons tracées jusqu'aux bars.
+- [Le planning des congés d'une brasserie artisanale](https://azimys.com/planning-conges-brasserie-artisanale.html): Congés et absences d'une petite brasserie : brassages, festivals et salons, livraisons, demandes à valider, soldes de congés payés, export Excel.
+- [Facturer les clients professionnels d'une société d'ambulances](https://azimys.com/logiciel-facturation-ambulance.html): Facturez cliniques, établissements, événements et transports privés : devis, factures, échéances. L'Assurance maladie reste sur votre logiciel agréé.
+- [Les consommables d'une société d'ambulances, jamais périmés](https://azimys.com/logiciel-gestion-stock-ambulance.html): Stock d'une société d'ambulances : consommables médicaux par lot et date de péremption, dotation de chaque véhicule, stock minimum, rappels de lots.
+- [Le planning des congés d'une société d'ambulances](https://azimys.com/planning-conges-ambulance.html): Congés et absences des ambulanciers et auxiliaires : demandes à valider, soldes de congés payés, AFGSU à recycler, export Excel. Sans planning de gardes.
+- [La facturation d'une entreprise de nettoyage](https://azimys.com/logiciel-facturation-entreprise-nettoyage.html): Facturation d'une entreprise de nettoyage : forfaits mensuels, passages, remises en état, devis, syndics et entreprises, échéances et retards de paiement.
+- [Les produits d'entretien, du dépôt jusqu'à chaque site](https://azimys.com/logiciel-gestion-stock-entreprise-nettoyage.html): Stock d'une entreprise de nettoyage : produits et consommables au dépôt et dans les véhicules, stock minimum, commandes aux fournisseurs, fiches de sécurité.
+- [Le planning des congés des agents de propreté](https://azimys.com/planning-conges-entreprise-nettoyage.html): Congés et absences des agents de propreté : remplacements à prévoir, temps partiels, demandes à valider, soldes de congés payés, export Excel.
+
+## Guides pratiques
+
+- [Qu'est-ce qu'un ERP ? La définition simple](https://azimys.com/qu-est-ce-qu-un-erp.html): Définition, à quoi il sert, et quand une PME en a besoin.
+- [Combien coûte un ERP pour une PME ?](https://azimys.com/prix-erp-pme.html): Licence, abonnement, mise en place : ce qui fait le prix.
+- [Passer d'Excel à un logiciel de gestion](https://azimys.com/passer-d-excel-a-un-logiciel-de-gestion.html): Quand Excel ne suffit plus, et comment changer sans tout perdre.
+- [Comment calculer les congés payés ?](https://azimys.com/calcul-conges-payes.html): Acquisition, période de référence, arrivée en cours d'année, arrêts maladie.
+- [Comment faire une matrice de compétences ?](https://azimys.com/comment-faire-une-matrice-de-competences.html): Les niveaux, les savoir-faire, et les compétences fragiles.
+- [Suivre l'étalonnage des instruments de mesure](https://azimys.com/suivi-etalonnage-instruments-de-mesure.html): Périodicité, vérification, certificats, outil non conforme.
+- [Comment faire un rappel de lot ?](https://azimys.com/rappel-de-lot.html): Retrouver le lot, les clients livrés, et prévenir en quelques minutes.
+- [Mentions obligatoires sur une facture : la liste](https://azimys.com/mentions-obligatoires-facture.html): La liste complète, les nouvelles mentions et la facture électronique.
+- [Comment traiter une non-conformité ?](https://azimys.com/traiter-une-non-conformite.html): De la détection à la vérification de l'efficacité, étape par étape.
+- [Suivre l'entretien des véhicules de l'entreprise](https://azimys.com/suivi-entretien-vehicules-entreprise.html): Contrôles techniques, entretiens, assurances et coûts.
+
+## Comparer
+
+- [Logiciel de gestion ou Excel : que choisir ?](https://azimys.com/logiciel-de-gestion-ou-excel.html): Ce qu'Excel fait bien, où il coince, et quand changer.
+- [Comment choisir un ERP pour une TPE ou une PME ?](https://azimys.com/choisir-un-erp-pour-tpe.html): Les huit critères qui comptent et les questions à poser.
+
+## Outils gratuits
+
+- [Calculateur de congés payés gratuit](https://azimys.com/calculateur-conges-payes.html): Les congés acquis, arrivée en cours d'année et arrêt maladie compris.
+- [Calculer la date de recyclage d'une habilitation](https://azimys.com/date-recyclage-habilitation.html): Habilitation électrique, SST, CACES, amiante : la date de fin et quand recycler.
+- [Facture électronique 2027 : êtes-vous prêt ?](https://azimys.com/facture-electronique-2027.html): Calendrier, nouvelles mentions, sanctions, et un test pour savoir où vous en êtes.
+
+## Modèles Excel gratuits
+
+- [Modèle Excel gratuit : planning des congés](https://azimys.com/modele-excel-planning-conges.html): Un onglet par mois, jours fériés grisés, soldes de congés calculés.
+- [Modèle Excel gratuit : suivi des habilitations](https://azimys.com/modele-excel-suivi-habilitations.html): Habilitation électrique, SST, CACES, amiante : date de fin et alerte avant le recyclage.
+- [Modèle Excel gratuit : registre d'étalonnage](https://azimys.com/modele-excel-registre-etalonnage.html): Instruments de mesure, échéances, hors service, historique des certificats.
+- [Modèle Excel gratuit : matrice de compétences](https://azimys.com/modele-excel-matrice-competences.html): Niveaux de 0 à 4, compétences fragiles et polyvalence calculées.
+- [Modèle Excel gratuit : traçabilité des lots et DLC](https://azimys.com/modele-excel-registre-lots-dlc.html): Entrées, sorties, stock par lot, dates limites et rappel de lot.
+- [Modèle Excel gratuit : suivi des véhicules](https://azimys.com/modele-excel-suivi-vehicules.html): Contrôles techniques, assurances, entretiens et coût par véhicule.
+- [Modèles Excel gratuits pour PME et TPE](https://azimys.com/modeles-excel-gratuits.html): Six classeurs gratuits pour PME, avec leurs formules et leurs alertes.
+
+## Ressources gratuites
+
+- [Guides pratiques de gestion d'entreprise](https://azimys.com/guides.html): Les réponses aux questions de gestion qu'on nous pose.
