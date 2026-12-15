@@ -115,6 +115,8 @@
 - [Comment faire un rappel de lot ?](https://azimys.com/rappel-de-lot.html): Retrouver le lot, les clients livrés, et prévenir en quelques minutes.
 - [Mentions obligatoires sur une facture : la liste](https://azimys.com/mentions-obligatoires-facture.html): La liste complète, les nouvelles mentions et la facture électronique.
 - [Comment traiter une non-conformité ?](https://azimys.com/traiter-une-non-conformite.html): De la détection à la vérification de l'efficacité, étape par étape.
+- [Plateforme agréée : laquelle choisir pour la facture électronique ?](https://azimys.com/plateforme-agreee-facture-electronique.html): Son rôle, qui doit en choisir une, avant quand, et les questions à poser.
+- [Facturation électronique gratuite : le vrai du faux](https://azimys.com/facturation-electronique-gratuite.html): Ce qui est vraiment gratuit, ce qui se paie, et ce qu'il faut vérifier.
 - [Suivre l'entretien des véhicules de l'entreprise](https://azimys.com/suivi-entretien-vehicules-entreprise.html): Contrôles techniques, entretiens, assurances et coûts.
 
 ## Comparer
