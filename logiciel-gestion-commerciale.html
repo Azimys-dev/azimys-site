@@ -87,6 +87,23 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .vis .wrap { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+  .vis h1 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); }
+  .vis .lead { font-size: clamp(1.15rem, 1.8vw, 1.45rem); color: var(--ink); }
+  .lz { margin: 0; } .lz img { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: 0 40px 80px -40px rgba(15, 50, 60, .55); }
+  .vis-band .wrap { display: grid; gap: clamp(3.5rem, 8vw, 7rem); }
+  .vis-row { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+  .vis-row.rev { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); } .vis-row.rev > div { order: 2; }
+  section.vis + .toc, section.vis ~ .toc { display: none; }
+  .vis-row h2 { font-size: clamp(1.9rem, 3.4vw, 2.9rem); line-height: 1.08; margin-bottom: .8rem; }
+  .vis-row p { font-size: clamp(1.08rem, 1.5vw, 1.3rem); color: var(--muted); max-width: 30ch; }
+  details.all-d { max-width: 1640px; margin: 0 auto; padding: 0 max(16px, 4vw); }
+  details.all-d > summary { list-style: none; cursor: pointer; display: flex; justify-content: center; padding: 2rem 0; }
+  details.all-d > summary::-webkit-details-marker { display: none; }
+  details.all-d > summary span { font-weight: 700; color: var(--petrol); border: 1px solid rgba(15, 76, 92, .25); border-radius: 999px; padding: .8rem 1.4rem; background: rgba(255,255,255,.7); }
+  details.all-d > summary span::after { content: " +"; } details.all-d[open] > summary span::after { content: " −"; }
+  @media (max-width: 900px) { .vis .wrap, .vis-row, .vis-row.rev { grid-template-columns: 1fr; } .vis-row.rev > div { order: 0; } }
+
   .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
   .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
   .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
@@ -852,23 +869,34 @@
 </header>
 
 <main id="top">
-  <section class="hero landing" aria-labelledby="h1">
+  <section class="hero landing vis" aria-labelledby="h1">
     <div class="wrap">
       <div>
         <p class="crumbs"><a href="./">Azimys</a> › Gestion commerciale</p>
-        <h1 id="h1">Gestion commerciale, du devis à la facture.</h1>
-        <p class="kicker">Devis, commandes, livraisons, factures, stock.</p>
-        <p class="lead">Un devis accepté devient une commande, la commande réserve le stock, la livraison sort les bons lots et la facture se fait depuis la livraison. <b>Sans ressaisie</b>, avec les relances des factures en retard et vos commandes fournisseurs au même endroit.</p>
+        <h1 id="h1">Du devis à la facture, sans rien oublier.</h1>
+        <p class="lead">Devis, commandes, livraisons et factures se suivent tout seuls.</p>
         <div class="cta">
           <a class="btn btn-main" href="demo.html#activite:commerce/commandes">Essayer la démo</a>
-          <a class="btn" href="#fonctions">Voir les fonctions</a>
+          <a class="btn" href="tarifs.html">Dès 24,90 € TTC par mois</a>
         </div>
-        <p class="proof">Pour les commerces, négociants, grossistes, artisans et petites industries.</p>
       </div>
-      <figure class="zshot"><img src="assets/z/cmd.webp" width="405" height="420" alt="Commandes avec leur statut"></figure>
+      <figure class="lz"><img src="assets/lz/devis.webp" width="1600" height="1000" alt="Gestion commerciale : Devis, commandes, livraisons et factures se suivent tout seuls." fetchpriority="high"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#pb" data-toc="pb">Pourquoi</a><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Prix</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
+
+  <section class="band vis-band" aria-label="Gestion commerciale en images">
+    <div class="wrap">
+      <div class="vis-row"><div><h2>La commande en retard se voit.</h2><p>Manquants, à livrer, à facturer : chaque commande a sa couleur.</p></div>
+        <figure class="lz"><img src="assets/lz/cmd.webp" width="1600" height="1000" alt="La commande en retard se voit." loading="lazy"></figure></div>
+      <div class="vis-row rev"><div><h2>Rien n&#x27;est vendu deux fois.</h2><p>Le stock tient compte de ce qui est déjà promis.</p></div>
+        <figure class="lz"><img src="assets/lz/arts.webp" width="1600" height="1000" alt="Rien n&#x27;est vendu deux fois." loading="lazy"></figure></div>
+      <div class="vis-row"><div><h2>La relance au bon moment.</h2><p>Les factures en retard s&#x27;affichent avec leurs jours de retard.</p></div>
+        <figure class="lz"><img src="assets/lz/fac.webp" width="1600" height="1000" alt="La relance au bon moment." loading="lazy"></figure></div>
+    </div>
+  </section>
+
+  <details class="all-d"><summary><span>Tout savoir : Gestion commerciale</span></summary>
 
   <section class="band white" aria-labelledby="pb">
     <div class="wrap">
@@ -956,6 +984,8 @@
       </ul>
     </div>
   </section>
+
+  </details>
 
   <section class="band white" aria-labelledby="qs">
     <div class="wrap">

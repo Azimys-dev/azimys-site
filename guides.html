@@ -86,6 +86,23 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .vis .wrap { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+  .vis h1 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); }
+  .vis .lead { font-size: clamp(1.15rem, 1.8vw, 1.45rem); color: var(--ink); }
+  .lz { margin: 0; } .lz img { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: 0 40px 80px -40px rgba(15, 50, 60, .55); }
+  .vis-band .wrap { display: grid; gap: clamp(3.5rem, 8vw, 7rem); }
+  .vis-row { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+  .vis-row.rev { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); } .vis-row.rev > div { order: 2; }
+  section.vis + .toc, section.vis ~ .toc { display: none; }
+  .vis-row h2 { font-size: clamp(1.9rem, 3.4vw, 2.9rem); line-height: 1.08; margin-bottom: .8rem; }
+  .vis-row p { font-size: clamp(1.08rem, 1.5vw, 1.3rem); color: var(--muted); max-width: 30ch; }
+  details.all-d { max-width: 1640px; margin: 0 auto; padding: 0 max(16px, 4vw); }
+  details.all-d > summary { list-style: none; cursor: pointer; display: flex; justify-content: center; padding: 2rem 0; }
+  details.all-d > summary::-webkit-details-marker { display: none; }
+  details.all-d > summary span { font-weight: 700; color: var(--petrol); border: 1px solid rgba(15, 76, 92, .25); border-radius: 999px; padding: .8rem 1.4rem; background: rgba(255,255,255,.7); }
+  details.all-d > summary span::after { content: " +"; } details.all-d[open] > summary span::after { content: " −"; }
+  @media (max-width: 900px) { .vis .wrap, .vis-row, .vis-row.rev { grid-template-columns: 1fr; } .vis-row.rev > div { order: 0; } }
+
   .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
   .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
   .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }

@@ -87,6 +87,23 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .vis .wrap { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+  .vis h1 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); }
+  .vis .lead { font-size: clamp(1.15rem, 1.8vw, 1.45rem); color: var(--ink); }
+  .lz { margin: 0; } .lz img { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: 0 40px 80px -40px rgba(15, 50, 60, .55); }
+  .vis-band .wrap { display: grid; gap: clamp(3.5rem, 8vw, 7rem); }
+  .vis-row { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+  .vis-row.rev { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); } .vis-row.rev > div { order: 2; }
+  section.vis + .toc, section.vis ~ .toc { display: none; }
+  .vis-row h2 { font-size: clamp(1.9rem, 3.4vw, 2.9rem); line-height: 1.08; margin-bottom: .8rem; }
+  .vis-row p { font-size: clamp(1.08rem, 1.5vw, 1.3rem); color: var(--muted); max-width: 30ch; }
+  details.all-d { max-width: 1640px; margin: 0 auto; padding: 0 max(16px, 4vw); }
+  details.all-d > summary { list-style: none; cursor: pointer; display: flex; justify-content: center; padding: 2rem 0; }
+  details.all-d > summary::-webkit-details-marker { display: none; }
+  details.all-d > summary span { font-weight: 700; color: var(--petrol); border: 1px solid rgba(15, 76, 92, .25); border-radius: 999px; padding: .8rem 1.4rem; background: rgba(255,255,255,.7); }
+  details.all-d > summary span::after { content: " +"; } details.all-d[open] > summary span::after { content: " −"; }
+  @media (max-width: 900px) { .vis .wrap, .vis-row, .vis-row.rev { grid-template-columns: 1fr; } .vis-row.rev > div { order: 0; } }
+
   .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
   .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
   .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
@@ -852,23 +869,34 @@
 </header>
 
 <main id="top">
-  <section class="hero landing" aria-labelledby="h1">
+  <section class="hero landing vis" aria-labelledby="h1">
     <div class="wrap">
       <div>
         <p class="crumbs"><a href="./">Azimys</a> › Certificats de conformité et EASA Form 1</p>
-        <h1 id="h1">CoC, EASA Form 1 et bons de livraison, sans ressaisie.</h1>
-        <p class="kicker">De la commande au certificat signé.</p>
-        <p class="lead">Les références, les lots et les n° de série passent tout seuls de la commande et de l'OF au <b>bon de livraison, au certificat de conformité et à l'EASA Form 1</b>, puis à la facture. Plus de n° de série tapé quatre fois, plus de modèle Word à recopier.</p>
+        <h1 id="h1">Vos CoC et Form 1 en un clic.</h1>
+        <p class="lead">Le certificat se remplit avec la commande, le lot et la personne habilitée.</p>
         <div class="cta">
           <a class="btn btn-main" href="demo.html#activite:aero/coc">Essayer la démo</a>
-          <a class="btn" href="#fonctions">Voir les fonctions</a>
+          <a class="btn" href="tarifs.html">Dès 24,90 € TTC par mois</a>
         </div>
-        <p class="proof">Pour la production Part 21G, la maintenance Part 145 et Part-CAO, et le négoce de pièces.</p>
       </div>
-      <figure class="zshot"><img src="assets/z/coc.webp" width="405" height="266" alt="Certificats de conformité signés"></figure>
+      <figure class="lz"><img src="assets/lz/coc.webp" width="1600" height="1000" alt="Certificats : Le certificat se remplit avec la commande, le lot et la personne habilitée." fetchpriority="high"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#pb" data-toc="pb">Pourquoi</a><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Règles</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
+
+  <section class="band vis-band" aria-label="Certificats en images">
+    <div class="wrap">
+      <div class="vis-row"><div><h2>Le certificat choisi dès la commande.</h2><p>La commande dit ce qu&#x27;elle demande : CoC ou EASA Form 1.</p></div>
+        <figure class="lz"><img src="assets/lz/cmdl.webp" width="1600" height="1000" alt="Le certificat choisi dès la commande." loading="lazy"></figure></div>
+      <div class="vis-row rev"><div><h2>Signé par qui en a le droit.</h2><p>Les habilitations de chacun, avec leur date de fin.</p></div>
+        <figure class="lz"><img src="assets/lz/form.webp" width="1600" height="1000" alt="Signé par qui en a le droit." loading="lazy"></figure></div>
+      <div class="vis-row"><div><h2>Retrouvé en une recherche.</h2><p>Le certificat, la commande et le lot, d&#x27;un seul numéro.</p></div>
+        <figure class="lz"><img src="assets/lz/search.webp" width="1600" height="1000" alt="Retrouvé en une recherche." loading="lazy"></figure></div>
+    </div>
+  </section>
+
+  <details class="all-d"><summary><span>Tout savoir : Certificats</span></summary>
 
   <section class="band white" aria-labelledby="pb">
     <div class="wrap">
@@ -954,6 +982,8 @@
       </ul>
     </div>
   </section>
+
+  </details>
 
   <section class="band white" aria-labelledby="qs">
     <div class="wrap">
