@@ -1,0 +1,182 @@
+{
+"logiciel-facturation-ambulance": [
+405,
+265
+],
+"logiciel-facturation-atelier-aeronautique": [
+405,
+398
+],
+"logiciel-facturation-boulangerie": [
+405,
+265
+],
+"logiciel-facturation-boutique-vetements": [
+405,
+398
+],
+"logiciel-facturation-brasserie-artisanale": [
+405,
+265
+],
+"logiciel-facturation-cave-a-vin": [
+405,
+265
+],
+"logiciel-facturation-cosmetique-savonnerie": [
+405,
+265
+],
+"logiciel-facturation-entreprise-nettoyage": [
+405,
+265
+],
+"logiciel-facturation-epicerie": [
+405,
+398
+],
+"logiciel-facturation-garage": [
+405,
+265
+],
+"logiciel-facturation-maintenance-industrielle": [
+405,
+265
+],
+"logiciel-facturation-menuiserie": [
+405,
+265
+],
+"logiciel-facturation-plombier-electricien": [
+405,
+265
+],
+"logiciel-facturation-restaurant": [
+405,
+265
+],
+"logiciel-facturation-usinage": [
+405,
+265
+],
+"logiciel-gestion-stock-ambulance": [
+405,
+399
+],
+"logiciel-gestion-stock-atelier-aeronautique": [
+405,
+399
+],
+"logiciel-gestion-stock-boulangerie": [
+405,
+399
+],
+"logiciel-gestion-stock-boutique-vetements": [
+405,
+399
+],
+"logiciel-gestion-stock-brasserie-artisanale": [
+405,
+399
+],
+"logiciel-gestion-stock-cave-a-vin": [
+405,
+399
+],
+"logiciel-gestion-stock-cosmetique-savonnerie": [
+405,
+398
+],
+"logiciel-gestion-stock-entreprise-nettoyage": [
+405,
+399
+],
+"logiciel-gestion-stock-epicerie": [
+405,
+399
+],
+"logiciel-gestion-stock-garage": [
+405,
+399
+],
+"logiciel-gestion-stock-maintenance-industrielle": [
+405,
+399
+],
+"logiciel-gestion-stock-menuiserie": [
+405,
+399
+],
+"logiciel-gestion-stock-plombier-electricien": [
+405,
+399
+],
+"logiciel-gestion-stock-restaurant": [
+405,
+399
+],
+"logiciel-gestion-stock-usinage": [
+405,
+399
+],
+"planning-conges-ambulance": [
+405,
+380
+],
+"planning-conges-atelier-aeronautique": [
+405,
+380
+],
+"planning-conges-boulangerie": [
+405,
+380
+],
+"planning-conges-boutique-vetements": [
+405,
+324
+],
+"planning-conges-brasserie-artisanale": [
+405,
+325
+],
+"planning-conges-cave-a-vin": [
+405,
+380
+],
+"planning-conges-cosmetique-savonnerie": [
+405,
+325
+],
+"planning-conges-entreprise-nettoyage": [
+405,
+380
+],
+"planning-conges-epicerie": [
+405,
+380
+],
+"planning-conges-garage": [
+405,
+380
+],
+"planning-conges-maintenance-industrielle": [
+405,
+380
+],
+"planning-conges-menuiserie": [
+405,
+380
+],
+"planning-conges-plombier-electricien": [
+405,
+380
+],
+"planning-conges-restaurant": [
+405,
+380
+],
+"planning-conges-usinage": [
+405,
+381
+]
+}
