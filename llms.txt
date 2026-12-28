@@ -8,6 +8,7 @@
 
 ## Découvrir Azimys
 
+- [Qui est derrière Azimys](https://azimys.com/qui-sommes-nous.html): Azimys est né dans un atelier : qui est derrière le logiciel.
 - [Comment fonctionne Azimys](https://azimys.com/comment-ca-marche.html): En ligne ou chez vous, vos fichiers repris, opérationnel en une journée.
 - [Un QR code sur tout, une fiche pour tout](https://azimys.com/etiquettes-qr-codes.html): Un QR code sur tout : la fiche et son état en couleur, au téléphone.
 - [Prêt pour un audit, quel que soit votre métier](https://azimys.com/pret-pour-un-audit.html): Traçabilité, outillage, travaux visés, formations : tout est enregistré.
