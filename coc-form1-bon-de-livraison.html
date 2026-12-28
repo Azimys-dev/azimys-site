@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -854,13 +865,7 @@
         </div>
         <p class="proof">Pour la production Part 21G, la maintenance Part 145 et Part-CAO, et le négoce de pièces.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-total"><span>Commande CC-26-0126</span><strong class="num">Livrée</strong></div>
-        <div class="month"><b>BL-26-0202 Bon de livraison</b><span>2 pièces, S/N 0041 et 0042</span><em>BL</em></div>
-        <div class="month"><b>COC-26-0104 Certificat de conformité</b><span>Signé par une personne habilitée</span><em>CoC</em></div>
-        <div class="month"><b>F1-26-0045 EASA Form 1</b><span>NEW, bloc 13, en anglais et en français</span><em>21G</em></div>
-        <div class="month"><b>FA-2026-0044 Facture</b><span>Échéance à 30 jours</span><em>1 840 €</em></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/coc.webp" width="405" height="266" alt="Certificats de conformité signés"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#pb" data-toc="pb">Pourquoi</a><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Règles</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -890,41 +895,28 @@
       <article class="feature">
         <div class="f-text">
           <h3>Le certificat choisi dès la commande.</h3>
-          <p>À la prise de commande, vous indiquez ce que le client demande : un CoC, un EASA Form 1, les deux ou aucun. À la livraison, Azimys vous rappelle les certificats à émettre, et la commande reste « à certifier » tant qu'ils ne le sont pas.</p>
           <ul><li>BL avec les lots et les n° de série livrés</li><li>Certificats rattachés au BL</li><li>Toutes les commandes à certifier sur un écran</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>À la prise de commande, vous indiquez ce que le client demande : un CoC, un EASA Form 1, les deux ou aucun. À la livraison, Azimys vous rappelle les certificats à émettre, et la commande reste « à certifier » tant qu'ils ne le sont pas.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">CC-26-0126</span>2 harnais électriques</span><span class="pill p-warn">À certifier</span><span class="sub">CoC à émettre sur BL-26-0202</span></div>
-          <div class="ui-row"><span><span class="r">CC-26-0118</span>Support usiné S/N 0033</span><span class="pill p-warn">À certifier</span><span class="sub">Form 1 et CoC à émettre</span></div>
-          <div class="ui-row"><span><span class="r">CC-26-0112</span>Kit de fixation</span><span class="pill p-ok">Certifiée</span><span class="sub">COC-26-0099</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/cmd-label.webp" width="500" height="238" alt="Étiquette d'une commande avec des manquants" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>EASA Form 1 bilingue, production ou maintenance.</h3>
-          <p>Le Form 1 reprend la mise en page du formulaire 1-MF/CAO/145, en anglais et en français : bloc 13 pour une pièce neuve en production Part 21G, bloc 14 pour une remise en service après maintenance. Il se signe à la main par la personne habilitée.</p>
           <ul><li>Statut : NEW, OVERHAULED, REPAIRED, INSPECTED/TESTED, MODIFIED</li><li>Seules les personnes habilitées sont proposées comme signataires</li><li>Lié au BL, à l'OF ou à l'OM, et aux n° de série</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Le Form 1 reprend la mise en page du formulaire 1-MF/CAO/145, en anglais et en français : bloc 13 pour une pièce neuve en production Part 21G, bloc 14 pour une remise en service après maintenance. Il se signe à la main par la personne habilitée.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><b>Bloc 12</b> Statut / Travaux</span><span class="pill p-acc">NEW</span></div>
-          <div class="ui-row"><span><b>Bloc 13a</b> Production Part 21G</span><span class="pill p-ok">Coché</span></div>
-          <div class="ui-row"><span><b>Bloc 13b</b> Signature autorisée</span><span class="pill p-warn">SL, habilité</span><span class="sub">Signature manuscrite à l'impression</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/om-label.webp" width="500" height="238" alt="Étiquette d'un ordre de maintenance en cours" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>À votre image, et retrouvé en une recherche.</h3>
-          <p>Votre logo, vos coordonnées, vos agréments et votre code CAGE apparaissent sur le BL, les certificats et les factures. Chaque document se retrouve par son numéro, le client, un P/N ou un n° de série.</p>
           <ul><li>Un modèle propre à votre entreprise, sur demande</li><li>Facture créée à partir de la livraison, si vous activez la facturation</li><li>Sinon, les livraisons s'exportent pour votre logiciel actuel</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Votre logo, vos coordonnées, vos agréments et votre code CAGE apparaissent sur le BL, les certificats et les factures. Chaque document se retrouve par son numéro, le client, un P/N ou un n° de série.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><b>Recherche : 0033</b></span><span class="sub">3 documents trouvés</span></div>
-          <div class="ui-row"><span><span class="r">OF-26-0027</span>Ordre de fabrication</span><span class="pill p-ok">Terminé</span></div>
-          <div class="ui-row"><span><span class="r">BL-26-0201</span>Bon de livraison</span><span class="pill p-ok">Livré</span></div>
-          <div class="ui-row"><span><span class="r">F1-26-0044</span>EASA Form 1</span><span class="pill p-ok">Signé</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/search.webp" width="500" height="319" alt="Recherche : documents, lots et commandes" loading="lazy"></figure>
       </article>
 
       <div class="more">

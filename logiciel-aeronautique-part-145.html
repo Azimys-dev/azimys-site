@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -877,12 +888,7 @@
         </div>
         <p class="proof">Pour la maintenance Part 145 et Part-CAO, la production Part 21G, la conception Part 21J, les organismes EN 9100 et la défense.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">OM-26-0014</span>Réparation d'un équipement, S/N 0471</span><span class="pill p-acc">En cours</span><span class="sub">Opération 30 sur 60, visée par JM</span></div>
-        <div class="ui-row"><span><span class="r">OF-26-0031</span>12 supports usinés</span><span class="pill p-ok">Clôturé</span><span class="sub">Contrôle final, autorisation n° QA-07</span></div>
-        <div class="ui-row"><span><span class="r">F1-26-0044</span>EASA Form 1, S/N 0033</span><span class="pill p-ok">Émis</span><span class="sub">Production, signé par la personne habilitée</span></div>
-        <div class="ui-row off"><span><span class="r">CLE-007</span>Clé dynamométrique 20-100 N·m</span><span class="pill p-bad">Non conforme</span><span class="why">3 dossiers à réexaminer</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/om-label.webp" width="500" height="238" alt="Étiquette d'un ordre de maintenance en cours"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#pb" data-toc="pb">Pourquoi</a><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Règles</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Par module</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -912,42 +918,28 @@
       <article class="feature">
         <div class="f-text">
           <h3>OM et OF signés opération par opération.</h3>
-          <p>L'ordre de maintenance garde ses dix sections, l'ordre de fabrication suit sa gamme. Chaque opération, numérotée 10, 20, 30…, reçoit son visa, sa date et ses heures. Les pièces posées gardent leur lot ou leur n° de série et le certificat d'origine du lot, et le contrôle final porte le n° d'autorisation de la personne qui signe.</p>
           <ul><li>En-tête avec votre agrément et la référence de votre formulaire</li><li>QR code sur chaque page imprimée</li><li>Non-conformités rattachées, reprises dans le dossier</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>L'ordre de maintenance garde ses dix sections, l'ordre de fabrication suit sa gamme. Chaque opération, numérotée 10, 20, 30…, reçoit son visa, sa date et ses heures. Les pièces posées gardent leur lot ou leur n° de série et le certificat d'origine du lot, et le contrôle final porte le n° d'autorisation de la personne qui signe.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><b>10 Réception et inspection</b></span><span class="pill p-ok">JM, 0,5 h</span></div>
-          <div class="ui-row"><span><b>20 Démontage</b></span><span class="pill p-ok">JM, 1,5 h</span></div>
-          <div class="ui-row"><span><b>30 Remplacement du vérin</b></span><span class="pill p-acc">En cours</span><span class="sub">Vérin S/N 7781, Form 1 du fournisseur</span></div>
-          <div class="ui-row"><span><b>60 Contrôle final</b></span><span class="sub">Personne habilitée, n° d'autorisation</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/of-label.webp" width="500" height="238" alt="Étiquette d'un ordre de fabrication en cours" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>L'outillage étalonné, relié aux dossiers.</h3>
-          <p>Chaque outil sorti est enregistré avec le n° de l'OM ou de l'OF, et la liste « Outillage et moyens de contrôle utilisés » du dossier se remplit seule. Un outil périmé ne sort pas. Un outil trouvé non conforme à l'étalonnage montre tout de suite les dossiers sur lesquels il a servi.</p>
           <ul><li>Échéances et alertes, envois chez le prestataire</li><li>Sortie et retour depuis la fiche du dossier</li><li>Analyse d'impact d'un outil non conforme</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque outil sorti est enregistré avec le n° de l'OM ou de l'OF, et la liste « Outillage et moyens de contrôle utilisés » du dossier se remplit seule. Un outil périmé ne sort pas. Un outil trouvé non conforme à l'étalonnage montre tout de suite les dossiers sur lesquels il a servi.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-total"><span>CLE-007, trouvée hors tolérance</span><strong class="num">3 dossiers</strong></div>
-          <div class="month"><b>OM-26-0011</b><span>Sortie le 09/06 par JM</span><em>À revoir</em></div>
-          <div class="month"><b>OF-26-0027</b><span>Sortie le 22/05 par CR</span><em>À revoir</em></div>
-          <div class="month"><b>OM-26-0004</b><span>Sortie le 18/03 par CR</span><em>À revoir</em></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/tool-perime.webp" width="500" height="238" alt="Étiquette d'un outil à l'étalonnage périmé" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>EASA Form 1 et CoC, sans ressaisie.</h3>
-          <p>À la livraison, le Form 1 de production ou de maintenance et le certificat de conformité reprennent les références, les quantités et les n° de série de l'OF ou de l'OM. Le Form 1 reprend la mise en page du formulaire 1-MF/CAO/145, en anglais et en français, et se signe par la personne habilitée.</p>
           <ul><li>Liés au bon de livraison et aux n° de série</li><li>Certificats d'origine des pièces retrouvés en un clic</li><li>Numérotation et archivage automatiques</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>À la livraison, le Form 1 de production ou de maintenance et le certificat de conformité reprennent les références, les quantités et les n° de série de l'OF ou de l'OM. Le Form 1 reprend la mise en page du formulaire 1-MF/CAO/145, en anglais et en français, et se signe par la personne habilitée.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">F1-26-0044</span>EASA Form 1, production</span><span class="pill p-ok">Émis</span></div>
-          <div class="ui-row"><span><span class="r">COC-26-0102</span>Certificat de conformité</span><span class="pill p-ok">Émis</span></div>
-          <div class="ui-row"><span><span class="r">BL-26-0150</span>Bon de livraison</span><span class="pill p-ok">Livré</span><span class="sub">Avec les n° de série livrés</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/coc.webp" width="405" height="266" alt="Certificats de conformité signés" loading="lazy"></figure>
       </article>
 
       <div class="more">

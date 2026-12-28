@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -854,12 +865,7 @@
         </div>
         <p class="proof">Pour les producteurs et artisans : alimentaire, boissons, cosmétique, savonnerie, chocolaterie, torréfaction, industrie.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">L26-118</span>Confiture abricot 220 g</span><span class="pill p-ok">En stock</span><span class="sub">240 pots, DDM 30/09/2028, réserve A</span></div>
-        <div class="ui-row"><span><span class="r">ABR-0921</span>Abricots, lot fournisseur</span><span class="pill p-ok">Utilisé</span><span class="sub">Dans les fabrications L26-118 et L26-121</span></div>
-        <div class="ui-row"><span><span class="r">L26-104</span>Sirop menthe 50 cl</span><span class="pill p-warn">Périme bientôt</span><span class="sub">DDM dans 25 jours : à vendre en premier</span></div>
-        <div class="ui-row off"><span><span class="r">SUC-0412</span>Sucre de canne bio</span><span class="pill p-bad">Quarantaine</span><span class="why">Certificat bio manquant</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/mag-food.webp" width="405" height="399" alt="Matières premières et recettes avec leur état"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#pb" data-toc="pb">Pourquoi</a><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Règles</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -889,41 +895,28 @@
       <article class="feature">
         <div class="f-text">
           <h3>Réception des matières, lot par lot.</h3>
-          <p>À chaque réception, le lot du fournisseur, sa date limite et son certificat (bio, conformité, analyse) sont enregistrés. Le bon de livraison et les certificats se photographient avec le téléphone et restent attachés au lot.</p>
           <ul><li>Lot, DLC ou DDM, emplacement</li><li>Certificats et BL scannés</li><li>Un lot douteux reste en quarantaine</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>À chaque réception, le lot du fournisseur, sa date limite et son certificat (bio, conformité, analyse) sont enregistrés. Le bon de livraison et les certificats se photographient avec le téléphone et restent attachés au lot.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><b>Lot du fournisseur</b></span><span class="pill p-ok">ABR-0921</span></div>
-          <div class="ui-row"><span><b>Date limite</b></span><span class="pill p-ok">12/11</span></div>
-          <div class="ui-row"><span><b>Certificat bio</b></span><span class="pill p-ok">Scanné</span><span class="sub">BL et certificat joints au lot</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/lot-food.webp" width="500" height="274" alt="Lot avec sa date limite" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Chaque fabrication garde ses ingrédients.</h3>
-          <p>Une recette (la nomenclature) dit ce qu'il faut pour un produit. À chaque fabrication, Azimys sort du stock les lots de matières utilisés, les plus anciens d'abord, et crée le lot de produit fini, auquel vous donnez sa date limite.</p>
           <ul><li>Ordre de fabrication signé étape par étape</li><li>Lots consommés enregistrés automatiquement</li><li>Manquants calculés avant de lancer</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Une recette (la nomenclature) dit ce qu'il faut pour un produit. À chaque fabrication, Azimys sort du stock les lots de matières utilisés, les plus anciens d'abord, et crée le lot de produit fini, auquel vous donnez sa date limite.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-total"><span>Fabrication L26-118</span><strong class="num">240 pots</strong></div>
-          <div class="month"><b>Abricots</b><span>Lot ABR-0921</span><em>48 kg</em></div>
-          <div class="month"><b>Sucre de canne</b><span>Lot SUC-0398</span><em>26 kg</em></div>
-          <div class="month"><b>Pots 220 g et couvercles</b><span>Lot P-2209</span><em>240</em></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/art-recette.webp" width="500" height="200" alt="Étiquette d'une recette" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Rappel de lot en une recherche.</h3>
-          <p>Tapez un n° de lot : Azimys montre d'où il vient, dans quelles fabrications il a servi, ce qui reste en stock et à quels clients il a été livré, avec les bons de livraison.</p>
           <ul><li>En amont : fournisseur, réception, certificat</li><li>En aval : fabrications, livraisons, clients</li><li>Export Excel pour l'organisme de contrôle</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Tapez un n° de lot : Azimys montre d'où il vient, dans quelles fabrications il a servi, ce qui reste en stock et à quels clients il a été livré, avec les bons de livraison.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">ABR-0921</span>Reçu le 02/10 de Vergers du Sud</span></div>
-          <div class="ui-row"><span><span class="r">L26-118</span>Fabriqué le 04/10, 240 pots</span></div>
-          <div class="ui-row"><span><b>Livré à</b></span><span class="sub">Épicerie Martin (BL-26-0142), Cave du Port (BL-26-0150)</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/search-lot.webp" width="500" height="319" alt="Recherche d'un lot" loading="lazy"></figure>
       </article>
 
       <div class="more">

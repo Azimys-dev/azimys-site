@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -854,11 +865,7 @@
         </div>
         <p class="proof">Un module simple, qui se prend seul, sans le stock ni les commandes.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">S/N 0148</span>Groupe électrogène</span><span class="pill p-acc">À l'atelier</span><span class="sub">3e passage, depuis 4 jours ouvrés</span></div>
-        <div class="ui-row"><span><b>Cette semaine</b></span><span class="pill p-ok">12 reçus</span><span class="sub">9 expédiés</span></div>
-        <div class="ui-row"><span><span class="r">S/N 2207</span>Compresseur</span><span class="pill p-ok">Expédié</span><span class="sub">Le 31/10, après 6 jours ouvrés</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/suivi.webp" width="405" height="357" alt="Réceptions de la semaine"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Prix</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -874,8 +881,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Réceptions et expéditions.</h3>
-          <p>Chaque équipement reçu s'enregistre en quelques secondes : date, type, P/N, n° de série, client et référence. Le P/N d'un type d'équipement se propose seul. L'expédition se note d'un clic.</p>
           <ul><li>Vue par semaine et par jour</li><li>P/N proposé selon le type</li><li>Expédié aujourd'hui, en un clic</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque équipement reçu s'enregistre en quelques secondes : date, type, P/N, n° de série, client et référence. Le P/N d'un type d'équipement se propose seul. L'expédition se note d'un clic.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><b>Lundi 02/11</b></span><span class="pill p-acc">4 reçus</span><span class="sub">3 expédiés</span></div>
@@ -886,21 +893,17 @@
       <article class="feature">
         <div class="f-text">
           <h3>L'historique de chaque n° de série.</h3>
-          <p>Une recherche par n° de série montre tous les passages de l'équipement, avec leurs dates et leurs délais. L'étiquette QR collée dessus ouvre toujours son dernier passage.</p>
           <ul><li>Tous les passages d'un équipement</li><li>Étiquette QR par équipement</li><li>Délais en jours ouvrés</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Une recherche par n° de série montre tous les passages de l'équipement, avec leurs dates et leurs délais. L'étiquette QR collée dessus ouvre toujours son dernier passage.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">S/N 0148</span>1er passage</span><span class="pill p-ok">Expédié</span><span class="sub">Mars 2026, 5 jours ouvrés</span></div>
-          <div class="ui-row"><span><span class="r">S/N 0148</span>2e passage</span><span class="pill p-ok">Expédié</span><span class="sub">Juin 2026, 3 jours ouvrés</span></div>
-          <div class="ui-row"><span><span class="r">S/N 0148</span>3e passage</span><span class="pill p-acc">À l'atelier</span><span class="sub">Depuis 4 jours ouvrés</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/suivi-eq.webp" width="500" height="238" alt="Étiquette d'un équipement à l'atelier" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Les chiffres qui comptent.</h3>
-          <p>L'accueil montre ce qui est à l'atelier, par type d'équipement, et ce qui est arrivé ou parti cette semaine. Tout s'exporte en Excel pour vos rapports d'activité.</p>
           <ul><li>Équipements à l'atelier par type</li><li>Arrivées et départs de la semaine</li><li>Export Excel</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>L'accueil montre ce qui est à l'atelier, par type d'équipement, et ce qui est arrivé ou parti cette semaine. Tout s'exporte en Excel pour vos rapports d'activité.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><b>Groupes électrogènes</b></span><span class="pill p-acc">5 à l'atelier</span></div>

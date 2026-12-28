@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -854,11 +865,7 @@
         </div>
         <p class="proof">Avec le module Magasin, dont il a besoin pour suivre le stock.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">CF-26-0042</span>Métallerie Durand</span><span class="pill p-bad">En retard</span><span class="sub">2 lignes sur 3 reçues, prévue le 28/10</span></div>
-        <div class="ui-row"><span><span class="r">CF-26-0043</span>Fournitures Bureau Plus</span><span class="pill p-warn">Attendue</span><span class="sub">Livraison prévue jeudi</span></div>
-        <div class="ui-row"><span><span class="r">CF-26-0039</span>Labo Étalonnage Sud</span><span class="pill p-ok">Reçue</span><span class="sub">Prestation réalisée, facture n° 2611</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/mag2.webp" width="405" height="399" alt="Articles en rupture, lot périmé, sous le minimum"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Prix</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -874,39 +881,28 @@
       <article class="feature">
         <div class="f-text">
           <h3>Les manquants deviennent des commandes.</h3>
-          <p>Azimys calcule ce qui manque pour honorer vos commandes et lancer vos fabrications, composant par composant, et repère les articles passés sous leur stock minimum. « Transférer en achat » prépare les commandes fournisseurs, groupées par fournisseur, avec le prix d'achat de la fiche ou le dernier prix payé.</p>
           <ul><li>Manquants calculés sur les nomenclatures</li><li>Stock minimum par article</li><li>Votre n° de commande, ou un n° automatique</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Azimys calcule ce qui manque pour honorer vos commandes et lancer vos fabrications, composant par composant, et repère les articles passés sous leur stock minimum. « Transférer en achat » prépare les commandes fournisseurs, groupées par fournisseur, avec le prix d'achat de la fiche ou le dernier prix payé.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><b>Tôle TL-30</b></span><span class="pill p-bad">Manquante</span><span class="sub">Il en faut 12 pour la commande CC-26-0128</span></div>
-          <div class="ui-row"><span><b>Vis CHC M5×20</b></span><span class="pill p-warn">Sous le minimum</span><span class="sub">140 en stock, minimum 200</span></div>
-          <div class="ui-row"><span><b>2 lignes transférées</b></span><span class="pill p-ok">Commande créée</span><span class="sub">CF-26-0044, Métallerie Durand</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/art-manquant.webp" width="500" height="200" alt="Étiquette d'un article manquant" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Une réception qui garde les preuves.</h3>
-          <p>Chaque ligne reçue entre en stock dans son lot, avec sa date de péremption, son emplacement et son certificat de conformité ou sa Form 1. Vous acceptez tout, une partie, ou vous mettez le lot en quarantaine. Une réception partielle laisse le reste attendu, et une commande non soldée se modifie encore.</p>
           <ul><li>Accepté, accepté en partie ou en quarantaine</li><li>Réceptions partielles</li><li>Certificats et bons de livraison scannés</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque ligne reçue entre en stock dans son lot, avec sa date de péremption, son emplacement et son certificat de conformité ou sa Form 1. Vous acceptez tout, une partie, ou vous mettez le lot en quarantaine. Une réception partielle laisse le reste attendu, et une commande non soldée se modifie encore.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">Lot</span>L26-0418</span><span class="pill p-ok">Accepté</span><span class="sub">CoC fournisseur scanné, bac B-04</span></div>
-          <div class="ui-row"><span><span class="r">Lot</span>L26-0419</span><span class="pill p-bad">Quarantaine</span><span class="sub">Hors tolérance : ne pas utiliser</span></div>
-          <div class="ui-row"><span><b>Reste à recevoir</b></span><span class="pill p-warn">8 pièces</span><span class="sub">Prévu le 06/11</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/lot-bientot.webp" width="500" height="311" alt="Lot qui périme bientôt, avec son certificat" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Les prestations aussi.</h3>
-          <p>Sous-traitance, étalonnage, transport : une prestation se commande comme un article et se réceptionne sans lot ni stock, avec la quantité réalisée, le n° de facture et les documents scannés.</p>
           <ul><li>Sous-traitance et services</li><li>Facture du fournisseur jointe</li><li>Bon de commande imprimé ou en PDF</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Sous-traitance, étalonnage, transport : une prestation se commande comme un article et se réceptionne sans lot ni stock, avec la quantité réalisée, le n° de facture et les documents scannés.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">CF-26-0039</span>Étalonnage de 6 outils</span><span class="pill p-ok">Réalisé</span><span class="sub">Facture n° 2611 jointe</span></div>
-          <div class="ui-row"><span><span class="r">CF-26-0040</span>Traitement de surface</span><span class="pill p-acc">En cours</span><span class="sub">Retour prévu le 12/11</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/cf-label.webp" width="500" height="238" alt="Commande fournisseur en cours" loading="lazy"></figure>
       </article>
 
       <div class="more"><div><h3>L'accueil</h3><p>Commandes en cours, en retard, attendues et reçues cette semaine : chaque chiffre s'ouvre d'un clic.</p></div><div><h3>Vos fournisseurs</h3><p>Coordonnées, contact et délai habituel, repris sur chaque commande.</p></div><div><h3>Prix protégés</h3><p>Les prix d'achat ne s'affichent qu'aux personnes qui ont les achats et à l'administrateur.</p></div><div><h3>Exports</h3><p>Commandes et réceptions en Excel, quand vous voulez.</p></div></div>

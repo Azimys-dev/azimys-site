@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -877,7 +888,7 @@
         </div>
         <p class="proof">Seule, 9,90 € TTC par mois de 1 à 3 utilisateurs. Au format de la facture électronique : 500 factures envoyées ou reçues par mois comprises, puis 0,02 € TTC par facture.</p>
       </div>
-      <figure class="wshot"><div class="wbar"><i></i><i></i><i></i><span>Azimys · Factures</span></div><img src="assets/ecran-factures-liste.webp" width="1500" height="775" alt="Les factures dans Azimys : à payer, payée, en retard"></figure>
+      <figure class="zshot"><img src="assets/z/fac.webp" width="405" height="398" alt="Factures à payer, payée, en retard"></figure>
         </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Prix</a><a href="#qs" data-toc="qs">Questions</a><a href="#pm" data-toc="pm">Par métier</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -893,34 +904,28 @@
       <article class="feature">
         <div class="f-text">
           <h3>Une facture conforme, en un clic.</h3>
-          <p>Les lignes se saisissent, se prennent dans vos articles ou viennent de la livraison. Azimys applique le régime de TVA du client, France, Union européenne ou export, ou la mention « TVA non applicable, article 293 B du CGI » pour une micro-entreprise, et ajoute l'échéance ainsi que les mentions sur les retards de paiement que la loi demande sur toute facture entre professionnels. Les appliquer ou non reste votre choix.</p>
           <ul><li>Numérotation continue</li><li>Mentions légales et conditions de paiement</li><li>Votre logo et vos coordonnées bancaires</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Les lignes se saisissent, se prennent dans vos articles ou viennent de la livraison. Azimys applique le régime de TVA du client, France, Union européenne ou export, ou la mention « TVA non applicable, article 293 B du CGI » pour une micro-entreprise, et ajoute l'échéance ainsi que les mentions sur les retards de paiement que la loi demande sur toute facture entre professionnels. Les appliquer ou non reste votre choix.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">BL-26-0142</span>Livré le 28/10</span><span class="pill p-ok">Facturé</span><span class="sub">Facture FA-26-0116</span></div>
-          <div class="ui-row"><span><span class="r">FA-26-0116</span>2 840,00 € HT</span><span class="pill p-acc">Émise</span><span class="sub">TVA 20 %, échéance le 30/11</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/bl.webp" width="405" height="266" alt="Bons de livraison"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Avoirs et paiements.</h3>
-          <p>Une facture émise ne se modifie plus : un avoir l'annule ou la corrige, en totalité ou en partie. Chaque paiement reçu s'enregistre avec son mode, et le reste dû se met à jour.</p>
           <ul><li>Avoirs partiels ou totaux</li><li>Paiements partiels</li><li>Reste dû par facture</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Une facture émise ne se modifie plus : un avoir l'annule ou la corrige, en totalité ou en partie. Chaque paiement reçu s'enregistre avec son mode, et le reste dû se met à jour.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">AV-26-0004</span>Avoir sur FA-26-0109</span><span class="pill p-acc">Émis</span><span class="sub">2 pièces retournées</span></div>
-          <div class="ui-row"><span><span class="r">FA-26-0115</span>Paiement par virement</span><span class="pill p-ok">Reçu</span><span class="sub">760,00 € le 31/10</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/fac-payee.webp" width="500" height="238" alt="Étiquette d'une facture payée" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Aucune facture oubliée.</h3>
-          <p>Les livraisons pas encore facturées et les factures échues sont signalées sur l'accueil. Le journal des ventes s'exporte pour votre comptable.</p>
           <ul><li>Livraisons à facturer</li><li>Factures en retard de paiement</li><li>Journal des ventes en Excel</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Les livraisons pas encore facturées et les factures échues sont signalées sur l'accueil. Le journal des ventes s'exporte pour votre comptable.</p></details>
         </div>
-        <figure class="wshot"><div class="wbar"><i></i><i></i><i></i><span>Facture en retard</span></div><img src="assets/ecran-facture-retard.webp" width="1200" height="749" alt="La fiche d'une facture en retard dans Azimys" loading="lazy"></figure>
+        <figure class="zshot"><img src="assets/z/fac-retard.webp" width="500" height="238" alt="Étiquette d'une facture en retard" loading="lazy"></figure>
       </article>
 
       <div class="more"><div><h3>Montants protégés</h3><p>Les totaux et le chiffre d'affaires ne s'affichent qu'à l'administrateur et aux personnes qui facturent.</p></div><div><h3>Coordonnées bancaires</h3><p>Votre IBAN sur chaque facture, réservé à ceux qui facturent.</p></div><div><h3>Facture électronique</h3><p>Réception obligatoire depuis le 1er septembre 2026, émission au plus tard le 1er septembre 2027 pour les PME, TPE et micro-entreprises. Azimys fait déjà vos factures au format européen exigé (EN 16931) ; leur envoi par une plateforme agréée est en cours d'ouverture.</p></div><div><h3>Factures d'achat lues pour vous</h3><p>Déposez le PDF ou la photo d'une facture fournisseur : Azimys lit le fournisseur, le n°, les dates, le total et la TVA, et vous n'avez qu'à vérifier.</p></div><div><h3>Exports</h3><p>Factures, avoirs, paiements et factures d'achat en Excel.</p></div></div>

@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -877,12 +888,7 @@
         </div>
         <p class="proof">Pour les ateliers et les PME de toute activité, aéronautique ou non.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">JM</span>Technicien</span><span class="pill p-ok">Présent</span></div>
-        <div class="ui-row"><span><span class="r">CR</span>Magasinier</span><span class="pill p-acc">Congés payés</span><span class="sub">Jusqu'au vendredi 23/10</span></div>
-        <div class="ui-row"><span><span class="r">SL</span>Contrôleur</span><span class="pill p-warn">RTT demandé</span><span class="sub">Lundi 26/10, à valider</span></div>
-        <div class="ui-row"><span><span class="r">NR</span>Technicien</span><span class="pill p-bad">Formation à renouveler</span><span class="sub">Facteurs humains, expire le 30/11</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/planning-m.webp" width="405" height="380" alt="Planning des congés"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#pb" data-toc="pb">Pourquoi</a><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">En bref</a><a href="#qs" data-toc="qs">Questions</a><a href="#pm" data-toc="pm">Par métier</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -912,41 +918,28 @@
       <article class="feature">
         <div class="f-text">
           <h3>Le planning des présences et des congés.</h3>
-          <p>Congés payés, RTT, arrêts, formations et autres absences, sur un calendrier mois par mois. Les demandes s'enregistrent puis se valident ou se refusent, et le solde de congés de chacun se calcule tout seul.</p>
           <ul><li>Jours ouvrés, jours fériés déduits</li><li>Congés payés sur la période du 1er juin au 31 mai</li><li>Demi-journées, demandes à valider, absents du jour</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Congés payés, RTT, arrêts, formations et autres absences, sur un calendrier mois par mois. Les demandes s'enregistrent puis se valident ou se refusent, et le solde de congés de chacun se calcule tout seul.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-total"><span>Congés payés de CR</span><strong class="num">14 jours</strong></div>
-          <div class="month"><b>Droit sur la période</b><span>Du 1er juin au 31 mai</span><em>25</em></div>
-          <div class="month"><b>Pris</b><span>Validés</span><em>9</em></div>
-          <div class="month"><b>Demandés</b><span>À valider</span><em>2</em></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/abs.webp" width="405" height="103" alt="Absence en cours" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>La matrice de compétences.</h3>
-          <p>Chaque personne, chaque savoir-faire, un niveau de 0 à 4. Azimys montre les compétences tenues par une seule personne : celles qu'il faut transmettre avant un départ ou une absence longue.</p>
           <ul><li>Vos propres savoir-faire, à votre vocabulaire</li><li>Chaque niveau daté, avec le nom de l'évaluateur</li><li>Les compétences à risque, en un coup d'œil</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque personne, chaque savoir-faire, un niveau de 0 à 4. Azimys montre les compétences tenues par une seule personne : celles qu'il faut transmettre avant un départ ou une absence longue.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><b>Câblage et sertissage</b></span><span class="pill p-ok">4 personnes</span></div>
-          <div class="ui-row"><span><b>Sellerie</b></span><span class="pill p-ok">3 personnes</span></div>
-          <div class="ui-row"><span><b>Contrôle final</b></span><span class="pill p-bad">1 seule personne</span><span class="sub">À transmettre</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/comp2.webp" width="481" height="353" alt="Niveaux de compétence de l'équipe" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Les formations et leur validité.</h3>
-          <p>Chaque formation suivie a sa date et sa durée de validité. Azimys prévient 60 jours avant l'expiration, comme pour un outil à étalonner, et liste les formations à renouveler.</p>
           <ul><li>Catalogue de vos formations, avec leur périodicité</li><li>Alerte 60 jours avant expiration</li><li>Historique par personne</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque formation suivie a sa date et sa durée de validité. Azimys prévient 60 jours avant l'expiration, comme pour un outil à étalonner, et liste les formations à renouveler.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">NR</span>Facteurs humains</span><span class="pill p-warn">Expire le 30/11</span></div>
-          <div class="ui-row"><span><span class="r">JM</span>Sensibilisation FOD</span><span class="pill p-ok">Valide</span><span class="sub">Jusqu'au 12/03/2028</span></div>
-          <div class="ui-row off"><span><span class="r">SL</span>Habilitation électrique</span><span class="pill p-bad">Expirée</span><span class="why">Depuis le 02/10</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/form.webp" width="500" height="268" alt="Tableau des formations et de leur validité" loading="lazy"></figure>
       </article>
     </div>
   </section>

@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -908,8 +919,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Devis et chantiers liés.</h3>
-          <p>Le devis reprend vos équipements, fournitures, heures et déplacements. Accepté, il devient la commande du chantier en un clic. Les livraisons partielles suivent l&#x27;avancement : quatre radiateurs posés sur dix, le reste la semaine prochaine.</p>
           <ul><li>Devis à votre en-tête, validité et relance</li><li>Avancement du chantier par livraisons partielles</li><li>Matériel réservé dans le dépôt</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Le devis reprend vos équipements, fournitures, heures et déplacements. Accepté, il devient la commande du chantier en un clic. Les livraisons partielles suivent l&#x27;avancement : quatre radiateurs posés sur dix, le reste la semaine prochaine.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><span class="r">CC-26-0151</span>Chaufferie du bâtiment B</span><span class="pill p-ok">Facturé</span><span class="sub">Payé lundi</span></div>
@@ -921,8 +932,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Le dépôt et les camions, à jour.</h3>
-          <p>Chaudières et chauffe-eau avec leur numéro de série, tubes, raccords, câbles : chaque article a son stock minimum et son emplacement. Ce qui manque pour les chantiers en cours se commande chez le bon distributeur.</p>
           <ul><li>Numéro de série de chaque appareil posé</li><li>Manquants calculés depuis les chantiers</li><li>Emplacements du dépôt</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaudières et chauffe-eau avec leur numéro de série, tubes, raccords, câbles : chaque article a son stock minimum et son emplacement. Ce qui manque pour les chantiers en cours se commande chez le bon distributeur.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><span class="r">RAD-1000</span>Radiateur acier 1 000 W</span><span class="pill p-warn">0 disponible</span><span class="sub">6 commandés pour l&#x27;école</span></div>
@@ -934,8 +945,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Habilitations et véhicules sans oubli.</h3>
-          <p>Habilitations électriques, attestation fluides frigorigènes, CACES, amiante, travail en hauteur : chaque formation a sa date de fin et son alerte. Les fourgons et le camion ont leurs contrôles, leurs entretiens et leurs coûts.</p>
           <ul><li>Alertes 60 jours avant chaque échéance</li><li>Contrôles techniques et assurances</li><li>Frais de déplacement par mois</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Habilitations électriques, attestation fluides frigorigènes, CACES, amiante, travail en hauteur : chaque formation a sa date de fin et son alerte. Les fourgons et le camion ont leurs contrôles, leurs entretiens et leurs coûts.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span>Habilitation électrique BR, Manon L.</span><span class="pill p-warn">Dans 40 jours</span><span class="sub">Recyclage programmé</span></div>

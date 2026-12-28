@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -854,11 +865,7 @@
         </div>
         <p class="proof">Avec le module Magasin, dont il a besoin pour réserver le stock.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">DV-26-0031</span>Devis Hôtel du Lac</span><span class="pill p-ok">Accepté</span><span class="sub">Devenu la commande CC-26-0058</span></div>
-        <div class="ui-row"><span><span class="r">CC-26-0058</span>Commande Hôtel du Lac</span><span class="pill p-warn">À livrer</span><span class="sub">Stock réservé, livraison prévue le 06/11</span></div>
-        <div class="ui-row"><span><span class="r">CC-26-0115</span>Pompe S/N 0211</span><span class="pill p-acc">En réparation</span><span class="sub">4 opérations signées sur 8</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/cmd.webp" width="405" height="420" alt="Commandes avec leur statut"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Prix</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -874,39 +881,28 @@
       <article class="feature">
         <div class="f-text">
           <h3>Des devis qui deviennent des commandes.</h3>
-          <p>Le devis reprend vos articles, vos prix, les frais d'emballage et de transport, la date de livraison et les conditions de paiement. Il reste en attente, expire à sa date de validité, ou devient la commande d'un clic : lignes, prix et livraison sont repris.</p>
           <ul><li>Devis numérotés, imprimés ou en PDF</li><li>En attente, expiré, accepté ou refusé</li><li>Commande créée depuis le devis accepté</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Le devis reprend vos articles, vos prix, les frais d'emballage et de transport, la date de livraison et les conditions de paiement. Il reste en attente, expire à sa date de validité, ou devient la commande d'un clic : lignes, prix et livraison sont repris.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">DV-26-0034</span>Devis Garage Martin</span><span class="pill p-warn">En attente</span><span class="sub">Valable jusqu'au 30/11</span></div>
-          <div class="ui-row"><span><span class="r">DV-26-0029</span>Devis Épicerie Fine</span><span class="pill p-bad">Expiré</span><span class="sub">Validité dépassée le 25/10</span></div>
-          <div class="ui-row"><span><span class="r">DV-26-0031</span>Devis Hôtel du Lac</span><span class="pill p-ok">Accepté</span><span class="sub">Commande CC-26-0058</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/devis.webp" width="405" height="398" alt="Devis en attente et refusé" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Le stock réservé, les manquants calculés.</h3>
-          <p>Ce qui est dû aux clients est réservé dans le magasin : le stock disponible tient compte des commandes en cours. Pour ce qui se fabrique, Azimys descend dans la nomenclature et liste les composants qui manquent, prêts à partir en commande fournisseur.</p>
           <ul><li>Réservation automatique du stock</li><li>Manquants composant par composant</li><li>Transfert en achat d'un clic</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Ce qui est dû aux clients est réservé dans le magasin : le stock disponible tient compte des commandes en cours. Pour ce qui se fabrique, Azimys descend dans la nomenclature et liste les composants qui manquent, prêts à partir en commande fournisseur.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">CC-26-0128</span>Châssis mécano-soudé</span><span class="pill p-bad">Manquants</span><span class="sub">Tôles TL-30 à commander</span></div>
-          <div class="ui-row"><span><span class="r">CC-26-0127</span>6 faisceaux électriques</span><span class="pill p-acc">Prêt pour OF</span><span class="sub">Composants en stock</span></div>
-          <div class="ui-row"><span><span class="r">CC-26-0126</span>2 carters usinés</span><span class="pill p-ok">Livrée</span><span class="sub">À facturer</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/art-stock.webp" width="500" height="200" alt="Étiquette d'un article en stock" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Réparations et maintenances.</h3>
-          <p>Un équipement confié par un client suit sa commande de réparation ou de maintenance, avec son n° de série : dossier de travaux, pièces posées, contrôle final, retour au client.</p>
           <ul><li>Commandes de vente, de réparation ou de maintenance</li><li>Pièces posées comptées sur la commande</li><li>Plusieurs contacts par client</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Un équipement confié par un client suit sa commande de réparation ou de maintenance, avec son n° de série : dossier de travaux, pièces posées, contrôle final, retour au client.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">CC-26-0115</span>Pompe hydraulique S/N 0211</span><span class="pill p-acc">En cours</span><span class="sub">Ordre de maintenance OM-26-0019</span></div>
-          <div class="ui-row"><span><span class="r">CC-26-0109</span>Compresseur S/N 7731</span><span class="pill p-ok">Prêt à expédier</span><span class="sub">Contrôle final signé</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/om-label.webp" width="500" height="238" alt="Étiquette d'un ordre de maintenance en cours" loading="lazy"></figure>
       </article>
 
       <div class="more"><div><h3>Vos clients</h3><p>Plusieurs contacts, régime de TVA, conditions de paiement, et une reprise depuis Excel.</p></div><div><h3>Recherche</h3><p>Une commande se retrouve par son n°, le client, une référence ou un n° de série.</p></div><div><h3>La TVA de chaque client</h3><p>France, Union européenne, export, ou franchise en base pour une micro-entreprise.</p></div><div><h3>Exports</h3><p>Toutes les commandes et leurs lignes en Excel.</p></div></div>

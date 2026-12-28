@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -854,11 +865,7 @@
         </div>
         <p class="proof">Se prend seul, ou avec le planning et les formations dans l'onglet Personnel.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><b>Soudure TIG</b></span><span class="pill p-bad">1 seule personne</span><span class="sub">À transmettre</span></div>
-        <div class="ui-row"><span><b>Contrôle dimensionnel</b></span><span class="pill p-ok">4 personnes</span><span class="sub">Dont 1 référent</span></div>
-        <div class="ui-row"><span><b>Sertissage</b></span><span class="pill p-warn">2 personnes</span><span class="sub">1 autre en formation</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/comp.webp" width="500" height="291" alt="Matrice de compétences"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Prix</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -874,33 +881,26 @@
       <article class="feature">
         <div class="f-text">
           <h3>Cinq niveaux, simples à lire.</h3>
-          <p>0 non formé, 1 en formation, 2 sous contrôle, 3 autonome, 4 référent qui peut former. Un clic sur une case change le niveau, avec la date et une remarque.</p>
           <ul><li>Niveaux de 0 à 4</li><li>Évaluation datée et signée</li><li>Remarque à chaque évaluation</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>0 non formé, 1 en formation, 2 sous contrôle, 3 autonome, 4 référent qui peut former. Un clic sur une case change le niveau, avec la date et une remarque.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">AB</span>Soudure TIG</span><span class="pill p-acc">4 · Référent</span><span class="sub">Évalué le 12/09</span></div>
-          <div class="ui-row"><span><span class="r">CR</span>Soudure TIG</span><span class="pill p-warn">1 · En formation</span><span class="sub">Évalué le 03/10</span></div>
-          <div class="ui-row"><span><span class="r">JM</span>Soudure TIG</span><span class="pill ">0 · Non formé</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/comp2.webp" width="481" height="353" alt="Niveaux de compétence de l'équipe" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Les compétences fragiles repérées.</h3>
-          <p>Une compétence tenue par une seule personne autonome est signalée : vous savez quoi transmettre en priorité, et qui peut former. La synthèse Qualité la reprend pour vos revues.</p>
           <ul><li>Compétences à une seule personne</li><li>Référents qui peuvent former</li><li>Reprises dans la synthèse Qualité</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Une compétence tenue par une seule personne autonome est signalée : vous savez quoi transmettre en priorité, et qui peut former. La synthèse Qualité la reprend pour vos revues.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><b>Soudure TIG</b></span><span class="pill p-bad">Fragile</span><span class="sub">1 autonome sur 6 personnes</span></div>
-          <div class="ui-row"><span><b>Contrôle final</b></span><span class="pill p-ok">Couvert</span><span class="sub">3 autonomes</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/form.webp" width="500" height="268" alt="Tableau des formations et de leur validité" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Vos savoir-faire, par catégorie.</h3>
-          <p>Vous créez vos compétences et leurs catégories, vous les renommez quand il le faut, et la matrice se trie par personne. Elle s'exporte en Excel pour l'audit.</p>
           <ul><li>Vos catégories et vos intitulés</li><li>Tri par personne</li><li>Export Excel</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Vous créez vos compétences et leurs catégories, vous les renommez quand il le faut, et la matrice se trie par personne. Elle s'exporte en Excel pour l'audit.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><b>Fabrication</b></span><span class="pill p-acc">6 compétences</span></div>

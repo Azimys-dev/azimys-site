@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -854,12 +865,7 @@
         </div>
         <p class="proof">Sans installation, sur ordinateur et sur téléphone. Votre registre Excel actuel s'importe en une fois.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">CD-002</span>Clé dynamométrique 5–25 N·m</span><span class="pill p-ok">Étalonné</span><span class="sub">Valide jusqu'au 28/10/2027</span></div>
-        <div class="ui-row"><span><span class="r">MU-001</span>Multimètre numérique</span><span class="pill p-warn">À étalonner</span><span class="sub">Échéance dans 12 jours</span></div>
-        <div class="ui-row off"><span><span class="r">CD-001</span>Clé dynamométrique 1–5 N·m</span><span class="pill p-bad">Périmé</span><span class="why">Étalonnage périmé depuis le 19/09 : sortie refusée</span></div>
-        <div class="ui-row"><span><span class="r">MG-001</span>Mégohmmètre</span><span class="pill p-acc">Chez le prestataire</span><span class="sub">Envoyé le 02/10, bon d'envoi EV-26-0007</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/tools.webp" width="405" height="403" alt="Outils périmé, en quarantaine, prolongé, à prévoir"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#pb" data-toc="pb">Pourquoi</a><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Règles</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -889,50 +895,35 @@
       <article class="feature">
         <div class="f-text">
           <h3>Un statut clair pour chaque outil.</h3>
-          <p>Étalonné, à étalonner, périmé, en quarantaine, chez le prestataire ou sorti : le tableau de bord montre l'état de votre parc, et l'échéancier les six prochains mois.</p>
           <ul><li>Périodicité par outil ou par catégorie</li><li>Alerte avant échéance, au délai que vous choisissez</li><li>Certificats d'étalonnage rattachés à chaque outil</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Étalonné, à étalonner, périmé, en quarantaine, chez le prestataire ou sorti : le tableau de bord montre l'état de votre parc, et l'échéancier les six prochains mois.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-total"><span>État du parc</span><strong class="num">48 outils</strong></div>
-          <div class="month"><b>Étalonnés</b><span>Utilisables</span><em>41</em></div>
-          <div class="month"><b>À étalonner</b><span>Échéance dans moins de 30 jours</span><em>4</em></div>
-          <div class="month"><b>Chez le prestataire</b><span>Retour attendu</span><em>2</em></div>
-          <div class="month"><b>Quarantaine</b><span>Ne pas utiliser</span><em>1</em></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/tool-label.webp" width="500" height="238" alt="Étiquette d'un outil étalonné" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Un outil périmé ne peut plus sortir.</h3>
-          <p>Chaque sortie est enregistrée avec le n° de l'ordre de fabrication ou de maintenance. Azimys refuse la sortie d'un outil périmé, en quarantaine ou chez le prestataire, et dit pourquoi.</p>
           <ul><li>Sortie et retour en quelques secondes, depuis un téléphone</li><li>Un choc signalé au retour met l'outil en quarantaine</li><li>Les outils utilisés sur un dossier, retrouvés en une recherche</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque sortie est enregistrée avec le n° de l'ordre de fabrication ou de maintenance. Azimys refuse la sortie d'un outil périmé, en quarantaine ou chez le prestataire, et dit pourquoi.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="ui-row"><span><span class="r">CD-003</span>Clé dynamométrique 20–100 N·m</span><span class="pill p-acc">Sorti</span><span class="sub">Par JM depuis 2 h, dossier OF-26-0014</span></div>
-          <div class="ui-row"><span><span class="r">PC-002</span>Pied à coulisse 150 mm</span><span class="pill p-ok">Disponible</span><span class="sub">Rangé en armoire A</span></div>
-          <div class="ui-row off"><span><span class="r">DY-001</span>Dynamomètre 0–500 N</span><span class="pill p-bad">Quarantaine</span><span class="why">Choc signalé au retour : sortie refusée</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/tool-perime.webp" width="500" height="238" alt="Étiquette d'un outil à l'étalonnage périmé" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Non conforme ? Les dossiers à revoir sont listés.</h3>
-          <p>Quand un étalonnage revient non conforme, l'outil passe en quarantaine et Azimys liste les dossiers sur lesquels il a servi depuis son dernier étalonnage conforme. Vous traitez la liste et la clôturez, avec visa.</p>
           <ul><li>Analyse d'impact automatique</li><li>Suivi jusqu'à la clôture</li><li>Export pour votre dossier qualité</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Quand un étalonnage revient non conforme, l'outil passe en quarantaine et Azimys liste les dossiers sur lesquels il a servi depuis son dernier étalonnage conforme. Vous traitez la liste et la clôturez, avec visa.</p></details>
         </div>
-        <div class="ui" aria-hidden="true">
-          <div class="note-bad"><b>DY-001 non conforme le 06/10.</b> Il a servi sur 3 dossiers depuis son dernier étalonnage conforme du 13/01.</div>
-          <div class="ui-row"><span><b>Dossier OF-26-0027</b></span><span class="sub">Sorti le 18/09 par SL</span></div>
-          <div class="ui-row"><span><b>Dossier OF-26-0011</b></span><span class="sub">Sorti le 09/06 par JM</span></div>
-          <div class="ui-row"><span><b>Dossier OF-26-0004</b></span><span class="sub">Sorti le 18/03 par CR</span></div>
-        </div>
+        <figure class="zshot"><img src="assets/z/tool-quar.webp" width="500" height="238" alt="Outil en quarantaine après un étalonnage non conforme" loading="lazy"></figure>
       </article>
 
       <article class="feature">
         <div class="f-text">
           <h3>Envois chez le prestataire et budget annuel.</h3>
-          <p>Cochez les outils à étalonner : Azimys prépare l'envoi groupé et le bon d'envoi à imprimer, puis suit les retours. Le planning des 12 prochains mois est chiffré avec le coût de chaque étalonnage.</p>
           <ul><li>Envois groupés et bons d'envoi numérotés</li><li>Retour enregistré avec le certificat et le résultat</li><li>Budget d'étalonnage mois par mois</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Cochez les outils à étalonner : Azimys prépare l'envoi groupé et le bon d'envoi à imprimer, puis suit les retours. Le planning des 12 prochains mois est chiffré avec le coût de chaque étalonnage.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-total"><span>À prévoir sur 12 mois</span><strong class="num">1 513 €</strong></div>

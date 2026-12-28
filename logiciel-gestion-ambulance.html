@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -908,8 +919,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Chaque véhicule suivi.</h3>
-          <p>Ambulances et VSL ont leur kilométrage, leurs contrôles techniques, leurs assurances et leurs entretiens, avec une alerte 60 jours ou 1 000 km avant. Les interventions et leurs factures se gardent, et les coûts se lisent par an et au kilomètre.</p>
           <ul><li>Contrôles, assurances, entretiens</li><li>Coûts par véhicule, par an et au km</li><li>Frais de carburant et de péage par mois</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Ambulances et VSL ont leur kilométrage, leurs contrôles techniques, leurs assurances et leurs entretiens, avec une alerte 60 jours ou 1 000 km avant. Les interventions et leurs factures se gardent, et les coûts se lisent par an et au kilomètre.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><span class="r">AM-101-MO</span>Master, ambulance 1</span><span class="pill p-warn">Contrôle dans 40 jours</span></div>
@@ -921,8 +932,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Le matériel à bord, toujours dans ses dates.</h3>
-          <p>Masques, compresses, couvertures de survie, gants, solution hydroalcoolique : chaque lot a sa date de péremption. Les lots qui arrivent à leur date apparaissent, ceux qui l&#x27;ont passée sont mis de côté.</p>
           <ul><li>Dates de péremption lot par lot</li><li>Lots périmés en quarantaine</li><li>Commandes au fournisseur en un clic</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Masques, compresses, couvertures de survie, gants, solution hydroalcoolique : chaque lot a sa date de péremption. Les lots qui arrivent à leur date apparaissent, ceux qui l&#x27;ont passée sont mis de côté.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row off"><span><span class="r">CMP-ST</span>Compresses stériles, lot CMP-2203</span><span class="pill p-bad">Périmé</span><span class="why">À détruire</span></div>
@@ -934,8 +945,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Les AFGSU et le planning des équipes.</h3>
-          <p>Chaque attestation (AFGSU 2, hygiène) a sa date de fin et son alerte. Le planning montre les congés, les arrêts, les récupérations de garde et les demandes à valider.</p>
           <ul><li>AFGSU et formations avec alerte</li><li>Planning, congés et récupérations</li><li>Matrice de compétences de l&#x27;équipe</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque attestation (AFGSU 2, hygiène) a sa date de fin et son alerte. Le planning montre les congés, les arrêts, les récupérations de garde et les demandes à valider.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span>AFGSU 2, Sabrina A.</span><span class="pill p-ok">À jour</span></div>

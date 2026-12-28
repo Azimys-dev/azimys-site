@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -908,8 +919,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Le stock par millésime et par lot.</h3>
-          <p>Chaque livraison d&#x27;un domaine crée un lot, avec son millésime et son fournisseur. Vous voyez ce qui est en cave, ce qui est réservé pour des commandes et ce qui arrive.</p>
           <ul><li>Stock réservé par les commandes</li><li>Emplacements en réserve et en boutique</li><li>Inventaire avec les écarts</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque livraison d&#x27;un domaine crée un lot, avec son millésime et son fournisseur. Vous voyez ce qui est en cave, ce qui est réservé pour des commandes et ce qui arrive.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><span class="r">BXS-20</span>Bordeaux supérieur 2020</span><span class="pill p-ok">36 bouteilles</span><span class="sub">24 réservées pour l&#x27;hôtel</span></div>
@@ -921,8 +932,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Des devis aux coffrets livrés.</h3>
-          <p>Le devis des coffrets accepté devient la commande ; ce qui manque se commande au domaine ; la livraison sort les bons lots ; la facture part depuis le bon de livraison.</p>
           <ul><li>Devis imprimés à votre en-tête</li><li>Manquants commandés en un clic</li><li>Facture depuis la livraison</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Le devis des coffrets accepté devient la commande ; ce qui manque se commande au domaine ; la livraison sort les bons lots ; la facture part depuis le bon de livraison.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><span class="r">CC-26-0047</span>30 coffrets, CSE Démo-Industrie</span><span class="pill p-warn">Champagne attendu</span><span class="sub">Commande CF-26-0020</span></div>
@@ -934,8 +945,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Les clients professionnels suivis.</h3>
-          <p>Restaurants, hôtels, traiteurs, comités d&#x27;entreprise, mairie : chacun a son délai de paiement. Les factures en retard se voient sur l&#x27;accueil, avec le montant dû.</p>
           <ul><li>Délais et fins de mois par client</li><li>Factures en retard sur l&#x27;accueil</li><li>Journal des ventes en Excel</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Restaurants, hôtels, traiteurs, comités d&#x27;entreprise, mairie : chacun a son délai de paiement. Les factures en retard se voient sur l&#x27;accueil, avec le montant dû.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><span class="r">FA-2026-0062</span>Restaurant Le Démo</span><span class="pill p-ok">Payée</span></div>

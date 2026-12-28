@@ -87,6 +87,17 @@
   .proof a { font-weight: 600; }
 
   .stack { position: relative; height: 540px; }
+  .zshot { margin: 0; align-self: center; display: flex; justify-content: center; }
+  .zshot img { display: block; width: 100%; max-width: 500px; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .zgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; max-width: 1380px; margin-inline: auto; }
+  .zcol { display: grid; gap: 1.25rem; }
+  .zcol img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 28px 56px -26px rgba(15, 50, 60, .45); }
+  .ztag { font: 700 .8rem/1 var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--petrol, #0f4c5c); margin: 0 0 -.25rem .25rem; }
+  @media (max-width: 900px) { .zgrid { grid-template-columns: 1fr; max-width: 460px; } }
+  details.more-t { margin-top: .6rem; } details.more-t > summary { cursor: pointer; color: var(--petrol, #0f4c5c); font-weight: 600; font-size: .95rem; list-style: none; }
+  details.more-t > summary::-webkit-details-marker { display: none; } details.more-t > summary::after { content: " +"; } details.more-t[open] > summary::after { content: " −"; }
+  details.more-t p { margin-top: .6rem; }
+
   .wshot { margin: 0; background: #fff; border: 1px solid rgba(15, 76, 92, .14); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(15, 50, 60, .45); }
   .wshot .wbar { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #eef3f4; border-bottom: 1px solid rgba(15, 76, 92, .1); font-size: .8rem; color: #5b6f75; }
   .wshot .wbar i { width: 10px; height: 10px; border-radius: 50%; background: #d3dcde; }
@@ -854,11 +865,7 @@
         </div>
         <p class="proof">Se prend seul, ou avec le planning et la matrice de compétences.</p>
       </div>
-      <div class="ui" aria-hidden="true">
-        <div class="ui-row"><span><span class="r">NR</span>Sauveteur secouriste du travail</span><span class="pill p-warn">Expire le 30/11</span><span class="sub">Recyclage à programmer</span></div>
-        <div class="ui-row"><span><span class="r">SL</span>CACES chariot élévateur</span><span class="pill p-bad">Expiré</span><span class="sub">Depuis le 02/10</span></div>
-        <div class="ui-row"><span><span class="r">AB</span>Habilitation électrique</span><span class="pill p-acc">Programmée</span><span class="sub">Recyclage le 18/11</span></div>
-      </div>
+      <figure class="zshot"><img src="assets/z/form.webp" width="500" height="268" alt="Tableau des formations et de leur validité"></figure>
     </div>
   </section>
 <nav class="toc" aria-label="Sur cette page"><div class="wrap"><span>Sur cette page</span><a href="#fn" data-toc="fn">Fonctions</a><a href="#cf" data-toc="cf">Prix</a><a href="#qs" data-toc="qs">Questions</a><a href="#rel" data-toc="rel">Autres modules</a><a href="#ct" data-toc="ct">Essayer</a></div></nav>
@@ -874,8 +881,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Votre catalogue de formations.</h3>
-          <p>Vous créez vos formations avec leur durée de validité et précisez celles qui sont obligatoires. Une formation obligatoire jamais suivie apparaît en rouge pour la personne concernée.</p>
           <ul><li>Validité en mois, ou sans échéance</li><li>Formations obligatoires signalées</li><li>Nom, domaine et validité modifiables</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Vous créez vos formations avec leur durée de validité et précisez celles qui sont obligatoires. Une formation obligatoire jamais suivie apparaît en rouge pour la personne concernée.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><b>Sauveteur secouriste du travail</b></span><span class="pill p-acc">24 mois</span><span class="sub">Obligatoire</span></div>
@@ -887,8 +894,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Les alertes avant l'échéance.</h3>
-          <p>Soixante jours avant l'expiration, la formation passe à l'orange sur le tableau et sur l'accueil. Une session programmée s'affiche à sa date ; une formation à prévoir, sans date encore, reste signalée.</p>
           <ul><li>Alerte 60 jours avant</li><li>Recyclage programmé ou à prévoir</li><li>Historique de chaque personne</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Soixante jours avant l'expiration, la formation passe à l'orange sur le tableau et sur l'accueil. Une session programmée s'affiche à sa date ; une formation à prévoir, sans date encore, reste signalée.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><span class="r">NR</span>SST</span><span class="pill p-warn">À renouveler</span><span class="sub">Expire le 30/11</span></div>
@@ -900,8 +907,8 @@
       <article class="feature">
         <div class="f-text">
           <h3>Prêt pour l'audit.</h3>
-          <p>Chaque session garde sa date, son organisme et son n° d'attestation. Une formation suivie ne se supprime que par l'administrateur, avec un motif, pour que l'historique reste complet.</p>
           <ul><li>Organisme et n° d'attestation</li><li>Historique conservé</li><li>Export Excel</li></ul>
+          <details class="more-t"><summary>En savoir plus</summary><p>Chaque session garde sa date, son organisme et son n° d'attestation. Une formation suivie ne se supprime que par l'administrateur, avec un motif, pour que l'historique reste complet.</p></details>
         </div>
         <div class="ui" aria-hidden="true">
           <div class="ui-row"><span><span class="r">NR</span>SST</span><span class="pill p-ok">Suivie</span><span class="sub">Le 30/11/2024, attestation n° 2411-08</span></div>
