@@ -1,0 +1,218 @@
+{
+"alimentaire-0": [
+405,
+399
+],
+"alimentaire-1": [
+500,
+274
+],
+"alimentaire-2": [
+500,
+238
+],
+"alimentaire-3": [
+405,
+398
+],
+"ambulance-0": [
+405,
+329
+],
+"ambulance-2": [
+500,
+295
+],
+"ambulance-3": [
+500,
+246
+],
+"batiment-0": [
+405,
+439
+],
+"batiment-1": [
+405,
+399
+],
+"batiment-2": [
+405,
+399
+],
+"batiment-3": [
+405,
+228
+],
+"boulangerie-0": [
+405,
+399
+],
+"boulangerie-1": [
+500,
+274
+],
+"boulangerie-2": [
+405,
+419
+],
+"boulangerie-3": [
+405,
+380
+],
+"boutique-0": [
+405,
+399
+],
+"boutique-1": [
+500,
+200
+],
+"boutique-2": [
+500,
+238
+],
+"boutique-3": [
+405,
+286
+],
+"brasserie-0": [
+405,
+459
+],
+"brasserie-1": [
+500,
+238
+],
+"brasserie-2": [
+500,
+236
+],
+"brasserie-3": [
+405,
+265
+],
+"commerce-0": [
+405,
+399
+],
+"commerce-1": [
+500,
+236
+],
+"commerce-2": [
+405,
+398
+],
+"commerce-3": [
+405,
+265
+],
+"cosmetique-0": [
+405,
+398
+],
+"cosmetique-1": [
+500,
+238
+],
+"cosmetique-2": [
+500,
+274
+],
+"cosmetique-3": [
+500,
+200
+],
+"garage-0": [
+405,
+459
+],
+"garage-2": [
+405,
+399
+],
+"garage-3": [
+405,
+252
+],
+"maintenance-0": [
+405,
+306
+],
+"maintenance-1": [
+500,
+238
+],
+"maintenance-2": [
+405,
+399
+],
+"maintenance-3": [
+405,
+203
+],
+"menuiserie-0": [
+405,
+266
+],
+"menuiserie-1": [
+405,
+398
+],
+"menuiserie-2": [
+500,
+238
+],
+"menuiserie-3": [
+405,
+399
+],
+"nettoyage-0": [
+405,
+266
+],
+"nettoyage-1": [
+405,
+380
+],
+"nettoyage-2": [
+405,
+399
+],
+"nettoyage-3": [
+405,
+265
+],
+"restaurant-0": [
+405,
+399
+],
+"restaurant-1": [
+500,
+274
+],
+"restaurant-2": [
+405,
+266
+],
+"restaurant-3": [
+405,
+380
+],
+"usinage-0": [
+405,
+439
+],
+"usinage-1": [
+500,
+238
+],
+"usinage-2": [
+500,
+274
+],
+"usinage-3": [
+405,
+203
+]
+}
